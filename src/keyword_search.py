@@ -1,29 +1,23 @@
 
 import json
 import re
+import heapq
 from pathlib import Path
 from rank_bm25 import BM25Okapi
 
 
 def tokenize(text):
-    """
-    Convert text into lowercase words.
-    """
     return re.findall(r"\b[a-zA-Z0-9_]+\b", text.lower())
 
 
 def load_chunks():
-
     file_path = Path("data/processed/chunks.json")
 
     with open(file_path, "r", encoding="utf-8") as file:
-        chunks = json.load(file)
-
-    return chunks
+        return json.load(file)
 
 
 def build_bm25(chunks):
-
     tokenized_chunks = [
         tokenize(chunk["text"])
         for chunk in chunks
@@ -35,29 +29,27 @@ def build_bm25(chunks):
 
 
 def search(query, chunks, bm25, top_k=3):
-
     tokenized_query = tokenize(query)
 
     scores = bm25.get_scores(tokenized_query)
 
-    ranked_indices = sorted(
-        range(len(scores)),
-        key=lambda i: scores[i],
-        reverse=True
+    top_results = heapq.nlargest(
+        top_k,
+        enumerate(scores),
+        key=lambda item: item[1]
     )
 
     results = []
 
-    for index in ranked_indices[:top_k]:
-
-        if scores[index] <= 0:
+    for index, score in top_results:
+        if score <= 0:
             continue
 
         results.append({
             "chunk_id": chunks[index]["chunk_id"],
             "filename": chunks[index]["filename"],
             "page_number": chunks[index]["page_number"],
-            "score": float(scores[index]),
+            "score": float(score),
             "text": chunks[index]["text"]
         })
 
@@ -65,7 +57,6 @@ def search(query, chunks, bm25, top_k=3):
 
 
 if __name__ == "__main__":
-
     print("Loading chunks...")
 
     chunks = load_chunks()
@@ -88,7 +79,6 @@ if __name__ == "__main__":
         print("No matching results found.")
 
     for result in results:
-
         print("\n-----------------------------")
         print("Chunk ID:", result["chunk_id"])
         print("Filename:", result["filename"])

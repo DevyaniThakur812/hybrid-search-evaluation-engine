@@ -1,0 +1,42 @@
+
+[
+    {
+        "query": "Python inheritance",
+        "relevant_chunk_ids": [
+            "classes_chunk_0063",
+            "classes_chunk_0066",
+            "classes_chunk_0068"
+        ]
+    },
+    {
+        "query": "Python classes",
+        "relevant_chunk_ids": [
+            "classes_chunk_0001",
+            "classes_chunk_0002",
+            "classes_chunk_0003"
+        ]
+    },
+   {
+    "query": "Python functions",
+    "relevant_chunk_ids": [
+        "controlflow_chunk_0038",
+        "controlflow_chunk_0083",
+        "controlflow_chunk_0049"
+    ]
+    },
+    {
+        "query": "Python exception handling",
+        "relevant_chunk_ids": [
+            "errors_chunk_0001",
+            "errors_chunk_0002"
+        ]
+    },
+    {
+    "query": "Python file handling",
+    "relevant_chunk_ids": [
+        "file_handling_chunk_0032",
+        "file_handling_chunk_0035",
+        "file_handling_chunk_0038"
+    ]
+    }
+]
