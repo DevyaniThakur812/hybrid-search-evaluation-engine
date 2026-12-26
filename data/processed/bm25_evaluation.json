@@ -3,5 +3,5 @@
     "total_queries": 5,
     "hit_rate_at_3": 0.4,
     "average_recall_at_3": 0.19999999999999998,
-    "average_latency_ms": 0.31378003768622875
+    "average_latency_ms": 0.4566399846225977
 }
