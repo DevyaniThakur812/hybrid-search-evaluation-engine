@@ -1,0 +1,69 @@
+{
+    "method": "Dense Vector Search",
+    "total_queries": 5,
+    "hit_rate_at_3": 0.8,
+    "average_recall_at_3": 0.39999999999999997,
+    "average_latency_ms": 39.09904006868601,
+    "query_results": [
+        {
+            "query": "Python inheritance",
+            "retrieved_chunks": [
+                "classes_chunk_0068",
+                "classes_chunk_0002",
+                "classes_chunk_0063"
+            ],
+            "relevant_retrieved": 2,
+            "recall_at_3": 0.6666666666666666,
+            "hit_at_3": 1,
+            "latency_ms": 142.81800016760826
+        },
+        {
+            "query": "Python classes",
+            "retrieved_chunks": [
+                "classes_chunk_0001",
+                "classes_chunk_0002",
+                "classes_chunk_0068"
+            ],
+            "relevant_retrieved": 2,
+            "recall_at_3": 0.6666666666666666,
+            "hit_at_3": 1,
+            "latency_ms": 12.549499981105328
+        },
+        {
+            "query": "Python functions",
+            "retrieved_chunks": [
+                "controlflow_chunk_0095",
+                "controlflow_chunk_0046",
+                "controlflow_chunk_0038"
+            ],
+            "relevant_retrieved": 1,
+            "recall_at_3": 0.3333333333333333,
+            "hit_at_3": 1,
+            "latency_ms": 17.830000026151538
+        },
+        {
+            "query": "Python exception handling",
+            "retrieved_chunks": [
+                "errors_chunk_0019",
+                "errors_chunk_0025",
+                "errors_chunk_0022"
+            ],
+            "relevant_retrieved": 0,
+            "recall_at_3": 0.0,
+            "hit_at_3": 0,
+            "latency_ms": 11.143699986860156
+        },
+        {
+            "query": "Python file handling",
+            "retrieved_chunks": [
+                "file_handling_chunk_0032",
+                "file_handling_chunk_0046",
+                "errors_chunk_0043"
+            ],
+            "relevant_retrieved": 1,
+            "recall_at_3": 0.3333333333333333,
+            "hit_at_3": 1,
+            "latency_ms": 11.15400018170476
+        }
+    ]
+}
