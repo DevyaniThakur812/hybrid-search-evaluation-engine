@@ -1,0 +1,71 @@
+{
+    "method": "Hybrid Search (BM25 + Dense + RRF)",
+    "total_queries": 5,
+    "candidate_k": 10,
+    "rrf_k": 60,
+    "hit_rate_at_3": 0.6,
+    "average_recall_at_3": 0.3333333333333333,
+    "average_latency_ms": 62.446320010349154,
+    "query_results": [
+        {
+            "query": "Python inheritance",
+            "retrieved_chunks": [
+                "classes_chunk_0068",
+                "classes_chunk_0063",
+                "classes_chunk_0062"
+            ],
+            "relevant_retrieved": 2,
+            "recall_at_3": 0.6666666666666666,
+            "hit_at_3": 1,
+            "latency_ms": 85.32549999654293
+        },
+        {
+            "query": "Python classes",
+            "retrieved_chunks": [
+                "classes_chunk_0002",
+                "classes_chunk_0001",
+                "classes_chunk_0068"
+            ],
+            "relevant_retrieved": 2,
+            "recall_at_3": 0.6666666666666666,
+            "hit_at_3": 1,
+            "latency_ms": 65.83249988034368
+        },
+        {
+            "query": "Python functions",
+            "retrieved_chunks": [
+                "controlflow_chunk_0095",
+                "standard_library_advanced_chunk_0031",
+                "controlflow_chunk_0046"
+            ],
+            "relevant_retrieved": 0,
+            "recall_at_3": 0.0,
+            "hit_at_3": 0,
+            "latency_ms": 50.24429992772639
+        },
+        {
+            "query": "Python exception handling",
+            "retrieved_chunks": [
+                "errors_chunk_0022",
+                "errors_chunk_0019",
+                "errors_chunk_0015"
+            ],
+            "relevant_retrieved": 0,
+            "recall_at_3": 0.0,
+            "hit_at_3": 0,
+            "latency_ms": 52.18530003912747
+        },
+        {
+            "query": "Python file handling",
+            "retrieved_chunks": [
+                "errors_chunk_0027",
+                "file_handling_chunk_0032",
+                "errors_chunk_0022"
+            ],
+            "relevant_retrieved": 1,
+            "recall_at_3": 0.3333333333333333,
+            "hit_at_3": 1,
+            "latency_ms": 58.64400020800531
+        }
+    ]
+}
