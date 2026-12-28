@@ -1,0 +1,72 @@
+{
+    "method": "Hybrid Search + Cross-Encoder Reranking",
+    "total_queries": 5,
+    "candidate_k": 10,
+    "rerank_k": 10,
+    "rrf_k": 60,
+    "hit_rate_at_3": 0.4,
+    "average_recall_at_3": 0.2,
+    "average_latency_ms": 709.6880799625069,
+    "query_results": [
+        {
+            "query": "Python inheritance",
+            "retrieved_chunks": [
+                "classes_chunk_0002",
+                "classes_chunk_0062",
+                "classes_chunk_0068"
+            ],
+            "relevant_retrieved": 1,
+            "recall_at_3": 0.3333333333333333,
+            "hit_at_3": 1,
+            "latency_ms": 691.0441999789327
+        },
+        {
+            "query": "Python classes",
+            "retrieved_chunks": [
+                "classes_chunk_0002",
+                "classes_chunk_0001",
+                "classes_chunk_0068"
+            ],
+            "relevant_retrieved": 2,
+            "recall_at_3": 0.6666666666666666,
+            "hit_at_3": 1,
+            "latency_ms": 641.2787998560816
+        },
+        {
+            "query": "Python functions",
+            "retrieved_chunks": [
+                "controlflow_chunk_0063",
+                "classes_chunk_0040",
+                "controlflow_chunk_0046"
+            ],
+            "relevant_retrieved": 0,
+            "recall_at_3": 0.0,
+            "hit_at_3": 0,
+            "latency_ms": 674.630899913609
+        },
+        {
+            "query": "Python exception handling",
+            "retrieved_chunks": [
+                "errors_chunk_0022",
+                "errors_chunk_0019",
+                "errors_chunk_0031"
+            ],
+            "relevant_retrieved": 0,
+            "recall_at_3": 0.0,
+            "hit_at_3": 0,
+            "latency_ms": 791.3406000006944
+        },
+        {
+            "query": "Python file handling",
+            "retrieved_chunks": [
+                "standard_library_chunk_0024",
+                "errors_chunk_0022",
+                "errors_chunk_0023"
+            ],
+            "relevant_retrieved": 0,
+            "recall_at_3": 0.0,
+            "hit_at_3": 0,
+            "latency_ms": 750.1459000632167
+        }
+    ]
+}

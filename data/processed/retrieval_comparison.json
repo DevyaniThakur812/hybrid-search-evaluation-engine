@@ -1,0 +1,42 @@
+{
+    "total_queries": 5,
+    "results": [
+        {
+            "method": "BM25",
+            "total_queries": 5,
+            "hit_rate_at_3": 0.4,
+            "average_recall_at_3": 0.19999999999999998,
+            "average_latency_ms": 0.4566399846225977
+        },
+        {
+            "method": "Dense",
+            "total_queries": 5,
+            "hit_rate_at_3": 0.8,
+            "average_recall_at_3": 0.39999999999999997,
+            "average_latency_ms": 39.09904006868601
+        },
+        {
+            "method": "Hybrid",
+            "total_queries": 5,
+            "hit_rate_at_3": 0.6,
+            "average_recall_at_3": 0.3333333333333333,
+            "average_latency_ms": 62.446320010349154
+        },
+        {
+            "method": "Hybrid + Reranking",
+            "total_queries": 5,
+            "hit_rate_at_3": 0.4,
+            "average_recall_at_3": 0.2,
+            "average_latency_ms": 709.6880799625069
+        }
+    ],
+    "best_recall_methods": [
+        "Dense"
+    ],
+    "best_hit_rate_methods": [
+        "Dense"
+    ],
+    "fastest_methods": [
+        "BM25"
+    ]
+}
