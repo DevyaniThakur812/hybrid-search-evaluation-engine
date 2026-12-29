@@ -16,10 +16,11 @@ def search(
     top_k=3,
     candidate_k=10,
     rerank_k=10,
-    rrf_k=60
+    rrf_k=60,
+    lsh_index=None,
+    faiss_index=None
 ):
 
-    # Stage 1: Hybrid retrieval
     hybrid_results = hybrid_search(
         query,
         chunks,
@@ -28,17 +29,17 @@ def search(
         embedding_model,
         top_k=rerank_k,
         candidate_k=candidate_k,
-        rrf_k=rrf_k
+        rrf_k=rrf_k,
+        lsh_index=lsh_index,
+        faiss_index=faiss_index
     )
 
-    # Stage 2: Cross-encoder reranking
-    final_results = rerank(
+    return rerank(
         query,
         hybrid_results,
         reranker_model,
         top_k=top_k
     )
-
     return final_results
 
 

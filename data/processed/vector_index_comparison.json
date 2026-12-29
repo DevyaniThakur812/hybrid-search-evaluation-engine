@@ -1,0 +1,31 @@
+{
+    "total_queries": 541,
+    "top_k": 3,
+    "repeats": 5,
+    "results": [
+        {
+            "method": "NumPy Exact",
+            "ann_recall_at_3": 1.0,
+            "average_latency_ms": 0.021975250279788243,
+            "p95_latency_ms": 0.027345200032868885
+        },
+        {
+            "method": "Custom LSH",
+            "ann_recall_at_3": 0.7122612446087492,
+            "average_latency_ms": 0.05002730978686081,
+            "p95_latency_ms": 0.07622100001754005
+        },
+        {
+            "method": "FAISS Flat",
+            "ann_recall_at_3": 1.0,
+            "average_latency_ms": 0.012319141589779198,
+            "p95_latency_ms": 0.014699800522066646
+        },
+        {
+            "method": "FAISS HNSW",
+            "ann_recall_at_3": 1.0,
+            "average_latency_ms": 0.017806513126653985,
+            "p95_latency_ms": 0.02638419973663985
+        }
+    ]
+}
