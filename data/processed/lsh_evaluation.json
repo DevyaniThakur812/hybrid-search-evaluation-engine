@@ -1,0 +1,9 @@
+{
+    "total_queries": 541,
+    "ann_recall_at_3": 0.7122612446087492,
+    "average_candidates": 67.5286506469501,
+    "average_candidate_reduction_percent": 87.51780949224582,
+    "exact_latency_ms": 0.021743439241224648,
+    "indexed_latency_ms": 0.04803400457442468,
+    "exact_fallbacks": 0
+}
