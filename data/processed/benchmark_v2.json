@@ -1,0 +1,436 @@
+[
+    {
+        "query_id": "q001",
+        "query": "What is multiple inheritance in Python?",
+        "category": "keyword",
+        "expected_filename": "classes.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "classes_chunk_0063",
+            "classes_chunk_0064",
+            "classes_chunk_0067",
+            "classes_chunk_0065",
+            "classes_chunk_0002"
+        ],
+        "reference_answer": "Multiple inheritance lets a class derive from more than one base class, for example class Child(Base1, Base2):. Python uses a method resolution order (MRO) to resolve inherited attributes and methods, preserving the declared precedence and avoiding repeated visits to a shared ancestor.",
+        "verified": true
+    },
+    {
+        "query_id": "q002",
+        "query": "What is a lambda expression in Python?",
+        "category": "keyword",
+        "expected_filename": "controlflow.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "controlflow_chunk_0083",
+            "controlflow_chunk_0084",
+            "controlflow_chunk_0085"
+        ],
+        "reference_answer": "A lambda expression creates an anonymous function consisting of one expression. For example, lambda a, b: a + b returns the sum of two arguments. Lambdas can be passed as functions, such as the key argument to list.sort().",
+        "verified": true
+    },
+    {
+        "query_id": "q003",
+        "query": "What are list comprehensions?",
+        "category": "keyword",
+        "expected_filename": "datastructures.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "datastructures_chunk_0015",
+            "datastructures_chunk_0016",
+            "datastructures_chunk_0013",
+            "datastructures_chunk_0014",
+            "datastructures_chunk_0018"
+        ],
+        "reference_answer": "A list comprehension creates a new list from an iterable using a compact expression in square brackets. Its syntax contains an expression, a for clause, and optional additional for or if clauses. For example, [x**2 for x in range(10)] produces squares.",
+        "verified": true
+    },
+    {
+        "query_id": "q004",
+        "query": "What is exception chaining?",
+        "category": "keyword",
+        "expected_filename": "errors.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "errors_chunk_0026",
+            "errors_chunk_0028",
+            "errors_chunk_0029",
+            "errors_chunk_0030",
+            "errors_chunk_0027"
+        ],
+        "reference_answer": "Exception chaining associates a new exception with an earlier one so that the traceback preserves their relationship. Python automatically associates exceptions raised while handling another exception; use raise NewError(...) from exc to specify an explicit cause, or from None to suppress the displayed automatic chain.",
+        "verified": true
+    },
+    {
+        "query_id": "q005",
+        "query": "What are formatted string literals?",
+        "category": "keyword",
+        "expected_filename": "file_handling.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "file_handling_chunk_0011",
+            "file_handling_chunk_0012",
+            "file_handling_chunk_0003",
+            "file_handling_chunk_0002",
+            "introduction_chunk_0029"
+        ],
+        "reference_answer": "Formatted string literals (f-strings) begin with f or F and evaluate expressions enclosed in braces. For example, with name = \"Ada\", f\"Hello {name}\" produces \"Hello Ada\". An optional format specification such as :.3f controls how a value is displayed.",
+        "verified": true
+    },
+    {
+        "query_id": "q006",
+        "query": "What is the Python module search path?",
+        "category": "keyword",
+        "expected_filename": "modules.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "modules_chunk_0017",
+            "modules_chunk_0018",
+            "modules_chunk_0019",
+            "modules_chunk_0028",
+            "modules_chunk_0029"
+        ],
+        "reference_answer": "The module search path is the list of directories in sys.path consulted when importing modules after checking for a built-in module. It is initialized from the input script directory (or current directory when no script is specified), PYTHONPATH, and installation-dependent default locations. It can be modified during execution.",
+        "verified": true
+    },
+    {
+        "query_id": "q007",
+        "query": "What is the purpose of the logging module?",
+        "category": "keyword",
+        "expected_filename": "standard_library_advanced.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "standard_library_advanced_chunk_0020",
+            "standard_library_advanced_chunk_0021",
+            "standard_library_advanced_chunk_0022"
+        ],
+        "reference_answer": "The logging module provides configurable recording of program events. It supports DEBUG, INFO, WARNING, ERROR and CRITICAL message levels, and can send messages to standard error, files and other destinations. By default, debug and informational messages are suppressed.",
+        "verified": true
+    },
+    {
+        "query_id": "q008",
+        "query": "What is tab completion in the Python interpreter?",
+        "category": "keyword",
+        "expected_filename": "interactive.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "interactive_chunk_0002",
+            "interactive_chunk_0003"
+        ],
+        "reference_answer": "Tab completion is an interactive interpreter feature that suggests completions when the Tab key is pressed. It considers Python statement names, local variables and module names; for dotted expressions it can suggest attributes of the object.",
+        "verified": true
+    },
+    {
+        "query_id": "q009",
+        "query": "How do I define a function in Python?",
+        "category": "semantic",
+        "expected_filename": "controlflow.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "controlflow_chunk_0038",
+            "controlflow_chunk_0037",
+            "controlflow_chunk_0046"
+        ],
+        "reference_answer": "Use the def keyword followed by the function name, parentheses containing its parameters, and a colon. Put the function body on subsequent indented lines. A return statement can provide a result. For example, def add(a, b): followed by an indented return a + b defines a function.",
+        "verified": true
+    },
+    {
+        "query_id": "q010",
+        "query": "How can I remove duplicate elements from a collection?",
+        "category": "semantic",
+        "expected_filename": "datastructures.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "datastructures_chunk_0056",
+            "datastructures_chunk_0038",
+            "datastructures_chunk_0039",
+            "datastructures_chunk_0040",
+            "datastructures_chunk_0057"
+        ],
+        "reference_answer": "Use set(collection) to eliminate duplicate hashable elements. A set contains unique elements and does not preserve the original sequence order. If a sorted result is desired, use sorted(set(collection)).",
+        "verified": true
+    },
+    {
+        "query_id": "q011",
+        "query": "How can I execute cleanup code even when an error occurs?",
+        "category": "semantic",
+        "expected_filename": "errors.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "errors_chunk_0034",
+            "errors_chunk_0033",
+            "errors_chunk_0035",
+            "errors_chunk_0041",
+            "errors_chunk_0043",
+            "file_handling_chunk_0031"
+        ],
+        "reference_answer": "Use a try/finally statement, placing cleanup code in the finally block. It runs on normal completion and when an exception occurs; an unhandled exception is normally re-raised after cleanup. For resources such as files that support context management, a with statement provides automatic cleanup.",
+        "verified": true
+    },
+    {
+        "query_id": "q012",
+        "query": "How can I save structured Python data to a file and load it again?",
+        "category": "semantic",
+        "expected_filename": "file_handling.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "file_handling_chunk_0047",
+            "file_handling_chunk_0046",
+            "file_handling_chunk_0044",
+            "file_handling_chunk_0045",
+            "file_handling_chunk_0048"
+        ],
+        "reference_answer": "Use the json module to serialize supported Python data such as lists and dictionaries. Open a file for writing and call json.dump(data, file); open the saved file for reading and call json.load(file) to reconstruct the data. JSON is an interoperable format.",
+        "verified": true
+    },
+    {
+        "query_id": "q013",
+        "query": "How can I make a class produce values one at a time instead of all at once?",
+        "category": "semantic",
+        "expected_filename": "classes.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "classes_chunk_0081",
+            "classes_chunk_0082",
+            "classes_chunk_0079",
+            "classes_chunk_0083",
+            "classes_chunk_0084",
+            "classes_chunk_0085"
+        ],
+        "reference_answer": "Implement the iterator protocol: define __iter__() to return an iterator (often self) and __next__() to return the next value, raising StopIteration when exhausted. A generator using yield is a simpler way to implement iteration; it automatically remembers execution state between calls.",
+        "verified": true
+    },
+    {
+        "query_id": "q014",
+        "query": "How can I find files whose names match a particular pattern?",
+        "category": "semantic",
+        "expected_filename": "standard_library.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "standard_library_chunk_0004"
+        ],
+        "reference_answer": "Use the glob module to search filenames with wildcard patterns. For example, import glob followed by glob.glob(\"*.py\") returns a list of matching Python filenames.",
+        "verified": true
+    },
+    {
+        "query_id": "q015",
+        "query": "How can I perform accurate decimal calculations for financial applications?",
+        "category": "semantic",
+        "expected_filename": "standard_library_advanced.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "standard_library_advanced_chunk_0033",
+            "standard_library_advanced_chunk_0034",
+            "standard_library_advanced_chunk_0035",
+            "standard_library_advanced_chunk_0036",
+            "standard_library_advanced_chunk_0037"
+        ],
+        "reference_answer": "Use Decimal from the decimal module for exact decimal representation and control over precision and rounding. Construct decimal values from strings, for example Decimal(\"0.70\"), to avoid binary floating-point representation errors. You can adjust precision using getcontext().prec.",
+        "verified": true
+    },
+    {
+        "query_id": "q016",
+        "query": "How can I make a Python file behave differently when executed directly rather than imported?",
+        "category": "semantic",
+        "expected_filename": "modules.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "modules_chunk_0015",
+            "modules_chunk_0016"
+        ],
+        "reference_answer": "Put code that should run only when a file is executed directly under the guard if __name__ == \"__main__\":. Python sets __name__ to \"__main__\" for the top-level script; when the file is imported, the guarded block does not run.",
+        "verified": true
+    },
+    {
+        "query_id": "q017",
+        "query": "What is the difference between class variables and instance variables?",
+        "category": "technical",
+        "expected_filename": "classes.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "classes_chunk_0043",
+            "classes_chunk_0044",
+            "classes_chunk_0045",
+            "classes_chunk_0046"
+        ],
+        "reference_answer": "Class variables are shared attributes of a class and its instances, whereas instance variables hold data specific to each object, often assigned using self in __init__. A mutable class variable such as a list is shared, so create a separate instance variable when each object needs its own list.",
+        "verified": true
+    },
+    {
+        "query_id": "q018",
+        "query": "What is the difference between positional-only and keyword-only parameters?",
+        "category": "technical",
+        "expected_filename": "controlflow.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "controlflow_chunk_0066",
+            "controlflow_chunk_0067",
+            "controlflow_chunk_0064",
+            "controlflow_chunk_0068",
+            "controlflow_chunk_0070",
+            "controlflow_chunk_0071",
+            "controlflow_chunk_0079"
+        ],
+        "reference_answer": "Positional-only parameters come before / in the function definition and must be supplied by position. Keyword-only parameters come after a bare * or *args and must be supplied by name. For example, def f(a, /, *, b): requires a positional argument for a and a keyword argument for b.",
+        "verified": true
+    },
+    {
+        "query_id": "q019",
+        "query": "Why are lists inefficient when used as queues?",
+        "category": "technical",
+        "expected_filename": "datastructures.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "datastructures_chunk_0011",
+            "datastructures_chunk_0012"
+        ],
+        "reference_answer": "Lists are inefficient for first-in, first-out queues because removing or inserting at the front requires shifting the remaining elements. Use collections.deque instead, which supports fast appends and pops at either end; append() adds a value and popleft() removes the oldest one.",
+        "verified": true
+    },
+    {
+        "query_id": "q020",
+        "query": "How does Python search for an exception handler when an exception occurs?",
+        "category": "technical",
+        "expected_filename": "errors.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "errors_chunk_0010",
+            "errors_chunk_0011",
+            "errors_chunk_0012",
+            "errors_chunk_0014",
+            "errors_chunk_0022",
+            "errors_chunk_0019"
+        ],
+        "reference_answer": "Python skips the rest of the try block when an exception is raised and executes the first matching except clause. An exception matches its class or a suitable base class. If no local handler matches, the exception propagates outward through enclosing try statements and callers, and is unhandled if none catches it.",
+        "verified": true
+    },
+    {
+        "query_id": "q021",
+        "query": "What is the difference between text mode and binary mode when opening files?",
+        "category": "technical",
+        "expected_filename": "file_handling.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "file_handling_chunk_0029",
+            "file_handling_chunk_0030",
+            "file_handling_chunk_0031",
+            "file_handling_chunk_0034",
+            "file_handling_chunk_0038"
+        ],
+        "reference_answer": "Text mode reads and writes strings using an encoding and normally translates line endings. Binary mode, selected by adding b to the file mode (such as rb or wb), reads and writes bytes without text conversions. Use binary mode for non-text data such as images or executables.",
+        "verified": true
+    },
+    {
+        "query_id": "q022",
+        "query": "How does Python distinguish division from floor division?",
+        "category": "technical",
+        "expected_filename": "introduction.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "introduction_chunk_0006",
+            "introduction_chunk_0005"
+        ],
+        "reference_answer": "For ordinary numeric operands, / performs true division and produces a floating-point result. The // operator performs floor division; with integer operands it gives the floored quotient as an integer. For example, 17 / 3 is approximately 5.6667, whereas 17 // 3 is 5.",
+        "verified": true
+    },
+    {
+        "query_id": "q023",
+        "query": "How do I repeat something a certain number of times?",
+        "category": "vague",
+        "expected_filename": "controlflow.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "controlflow_chunk_0007",
+            "controlflow_chunk_0008",
+            "controlflow_chunk_0009",
+            "controlflow_chunk_0010"
+        ],
+        "reference_answer": "Use a for loop with range(n) to repeat an action n times. For example, for i in range(5): runs the indented body five times, with i taking values 0 through 4. The stop value is excluded.",
+        "verified": true
+    },
+    {
+        "query_id": "q024",
+        "query": "How can I store information using names instead of numeric positions?",
+        "category": "vague",
+        "expected_filename": "datastructures.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "datastructures_chunk_0044",
+            "datastructures_chunk_0045",
+            "datastructures_chunk_0046",
+            "datastructures_chunk_0048",
+            "datastructures_chunk_0047"
+        ],
+        "reference_answer": "Use a dictionary (dict), which stores key-value pairs and looks up values by keys rather than numeric positions. Strings can be keys. For example, person = {\"name\": \"Ada\"} stores a named value, which can be retrieved with person[\"name\"].",
+        "verified": true
+    },
+    {
+        "query_id": "q025",
+        "query": "How do I measure how fast my Python code runs?",
+        "category": "vague",
+        "expected_filename": "standard_library.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "standard_library_chunk_0019",
+            "standard_library_chunk_0020"
+        ],
+        "reference_answer": "Use the timeit module to measure and compare small snippets of Python code, for example Timer(\"a+b\", \"a=1; b=2\").timeit() after importing Timer from timeit. For larger programs, profile and pstats help identify time-consuming sections.",
+        "verified": true
+    },
+    {
+        "query_id": "q026",
+        "query": "How can I run multiple tasks at the same time?",
+        "category": "vague",
+        "expected_filename": "standard_library_advanced.txt",
+        "answerable": true,
+        "relevant_chunk_ids": [
+            "standard_library_advanced_chunk_0016",
+            "standard_library_advanced_chunk_0017",
+            "standard_library_advanced_chunk_0015",
+            "standard_library_advanced_chunk_0018",
+            "standard_library_advanced_chunk_0019"
+        ],
+        "reference_answer": "Use the threading module for concurrent tasks, especially background or I/O work. Define a Thread with a run method, call start() to launch it while the main program continues, and call join() to wait for it. Coordinate shared resources with synchronization primitives or a queue.",
+        "verified": true
+    },
+    {
+        "query_id": "q027",
+        "query": "What is the capital of France?",
+        "category": "unanswerable",
+        "expected_filename": null,
+        "answerable": false,
+        "relevant_chunk_ids": [],
+        "reference_answer": "Answer not found in the provided documents.",
+        "verified": true
+    },
+    {
+        "query_id": "q028",
+        "query": "Who won the 2026 FIFA World Cup?",
+        "category": "unanswerable",
+        "expected_filename": null,
+        "answerable": false,
+        "relevant_chunk_ids": [],
+        "reference_answer": "Answer not found in the provided documents.",
+        "verified": true
+    },
+    {
+        "query_id": "q029",
+        "query": "How do I configure a Kubernetes cluster?",
+        "category": "unanswerable",
+        "expected_filename": null,
+        "answerable": false,
+        "relevant_chunk_ids": [],
+        "reference_answer": "Answer not found in the provided documents.",
+        "verified": true
+    },
+    {
+        "query_id": "q030",
+        "query": "How do I train a convolutional neural network using PyTorch?",
+        "category": "unanswerable",
+        "expected_filename": null,
+        "answerable": false,
+        "relevant_chunk_ids": [],
+        "reference_answer": "Answer not found in the provided documents.",
+        "verified": true
+    }
+]
