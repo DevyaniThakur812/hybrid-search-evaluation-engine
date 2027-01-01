@@ -1,0 +1,2985 @@
+{
+    "total_benchmark_questions": 30,
+    "evaluated_questions": 26,
+    "excluded_questions": 4,
+    "top_k": 10,
+    "vector_index": "FAISS Flat",
+    "candidate_k": 10,
+    "rerank_k": 10,
+    "summary": [
+        {
+            "method": "BM25",
+            "hit_rate_at_3": 0.7692307692307693,
+            "recall_at_3": 0.30714285714285716,
+            "recall_at_10": 0.46593406593406594,
+            "mrr_at_10": 0.6551282051282051,
+            "average_latency_ms": 9.449528615452717,
+            "p95_latency_ms": 16.48373274997539
+        },
+        {
+            "method": "Dense",
+            "hit_rate_at_3": 0.8461538461538461,
+            "recall_at_3": 0.4554945054945055,
+            "recall_at_10": 0.6168498168498169,
+            "mrr_at_10": 0.7291666666666666,
+            "average_latency_ms": 124.25568573067162,
+            "p95_latency_ms": 502.753634499868
+        },
+        {
+            "method": "Hybrid",
+            "hit_rate_at_3": 0.7692307692307693,
+            "recall_at_3": 0.33663003663003666,
+            "recall_at_10": 0.6476190476190476,
+            "mrr_at_10": 0.6487179487179487,
+            "average_latency_ms": 102.3230584616193,
+            "p95_latency_ms": 209.25129325064518
+        },
+        {
+            "method": "Hybrid + Reranking",
+            "hit_rate_at_3": 0.7307692307692307,
+            "recall_at_3": 0.35906593406593407,
+            "recall_at_10": 0.6476190476190476,
+            "mrr_at_10": 0.7391025641025641,
+            "average_latency_ms": 1312.7969944230945,
+            "p95_latency_ms": 2475.44907724955
+        }
+    ],
+    "per_query_results": {
+        "BM25": [
+            {
+                "query_id": "q001",
+                "query": "What is multiple inheritance in Python?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "classes_chunk_0063",
+                    "classes_chunk_0064",
+                    "classes_chunk_0067",
+                    "classes_chunk_0065",
+                    "classes_chunk_0002"
+                ],
+                "retrieved_chunk_ids": [
+                    "classes_chunk_0068",
+                    "classes_chunk_0063",
+                    "classes_chunk_0066",
+                    "classes_chunk_0065",
+                    "classes_chunk_0062",
+                    "classes_chunk_0002",
+                    "datastructures_chunk_0054",
+                    "classes_chunk_0067",
+                    "classes_chunk_0006",
+                    "classes_chunk_0057"
+                ],
+                "latency_ms": 6.370328999764752,
+                "hit_at_3": 1,
+                "recall_at_3": 0.2,
+                "recall_at_10": 0.8,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q002",
+                "query": "What is a lambda expression in Python?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0083",
+                    "controlflow_chunk_0084",
+                    "controlflow_chunk_0085"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0084",
+                    "controlflow_chunk_0083",
+                    "datastructures_chunk_0054",
+                    "classes_chunk_0015",
+                    "datastructures_chunk_0015",
+                    "classes_chunk_0020",
+                    "classes_chunk_0009",
+                    "controlflow_chunk_0021",
+                    "classes_chunk_0040",
+                    "datastructures_chunk_0062"
+                ],
+                "latency_ms": 11.021162000361073,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6666666666666666,
+                "recall_at_10": 0.6666666666666666,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q003",
+                "query": "What are list comprehensions?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0015",
+                    "datastructures_chunk_0016",
+                    "datastructures_chunk_0013",
+                    "datastructures_chunk_0014",
+                    "datastructures_chunk_0018"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0013",
+                    "datastructures_chunk_0042",
+                    "datastructures_chunk_0021",
+                    "datastructures_chunk_0054",
+                    "classes_chunk_0086",
+                    "classes_chunk_0087",
+                    "datastructures_chunk_0027",
+                    "datastructures_chunk_0020",
+                    "datastructures_chunk_0025",
+                    "controlflow_chunk_0029"
+                ],
+                "latency_ms": 6.244351000532333,
+                "hit_at_3": 1,
+                "recall_at_3": 0.2,
+                "recall_at_10": 0.2,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q004",
+                "query": "What is exception chaining?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "errors_chunk_0026",
+                    "errors_chunk_0028",
+                    "errors_chunk_0029",
+                    "errors_chunk_0030",
+                    "errors_chunk_0027"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0067",
+                    "errors_chunk_0025",
+                    "errors_chunk_0006",
+                    "datastructures_chunk_0054",
+                    "errors_chunk_0026",
+                    "errors_chunk_0031",
+                    "classes_chunk_0015",
+                    "classes_chunk_0040",
+                    "errors_chunk_0030",
+                    "errors_chunk_0007"
+                ],
+                "latency_ms": 0.8428490000369493,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.4,
+                "reciprocal_rank": 0.2
+            },
+            {
+                "query_id": "q005",
+                "query": "What are formatted string literals?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "file_handling_chunk_0011",
+                    "file_handling_chunk_0012",
+                    "file_handling_chunk_0003",
+                    "file_handling_chunk_0002",
+                    "introduction_chunk_0029"
+                ],
+                "retrieved_chunk_ids": [
+                    "file_handling_chunk_0010",
+                    "file_handling_chunk_0011",
+                    "file_handling_chunk_0002",
+                    "introduction_chunk_0029",
+                    "file_handling_chunk_0022",
+                    "introduction_chunk_0016",
+                    "introduction_chunk_0018",
+                    "file_handling_chunk_0018",
+                    "introduction_chunk_0019",
+                    "datastructures_chunk_0054"
+                ],
+                "latency_ms": 4.982329999620561,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 0.6,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q006",
+                "query": "What is the Python module search path?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "modules_chunk_0017",
+                    "modules_chunk_0018",
+                    "modules_chunk_0019",
+                    "modules_chunk_0028",
+                    "modules_chunk_0029"
+                ],
+                "retrieved_chunk_ids": [
+                    "modules_chunk_0019",
+                    "modules_chunk_0018",
+                    "modules_chunk_0020",
+                    "modules_chunk_0017",
+                    "modules_chunk_0016",
+                    "classes_chunk_0020",
+                    "modules_chunk_0028",
+                    "modules_chunk_0046",
+                    "modules_chunk_0029",
+                    "datastructures_chunk_0054"
+                ],
+                "latency_ms": 7.672499000364041,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q007",
+                "query": "What is the purpose of the logging module?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "standard_library_advanced_chunk_0020",
+                    "standard_library_advanced_chunk_0021",
+                    "standard_library_advanced_chunk_0022"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0020",
+                    "classes_chunk_0019",
+                    "standard_library_advanced_chunk_0019",
+                    "datastructures_chunk_0054",
+                    "classes_chunk_0015",
+                    "datastructures_chunk_0011",
+                    "modules_chunk_0009",
+                    "classes_chunk_0020",
+                    "errors_chunk_0006",
+                    "errors_chunk_0005"
+                ],
+                "latency_ms": 16.36341999983415,
+                "hit_at_3": 1,
+                "recall_at_3": 0.3333333333333333,
+                "recall_at_10": 0.3333333333333333,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q008",
+                "query": "What is tab completion in the Python interpreter?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "interactive_chunk_0002",
+                    "interactive_chunk_0003"
+                ],
+                "retrieved_chunk_ids": [
+                    "interactive_chunk_0002",
+                    "interactive_chunk_0005",
+                    "interactive_chunk_0001",
+                    "interactive_chunk_0004",
+                    "datastructures_chunk_0054",
+                    "introduction_chunk_0041",
+                    "classes_chunk_0020",
+                    "classes_chunk_0015",
+                    "classes_chunk_0014",
+                    "classes_chunk_0040"
+                ],
+                "latency_ms": 10.417067999696883,
+                "hit_at_3": 1,
+                "recall_at_3": 0.5,
+                "recall_at_10": 0.5,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q009",
+                "query": "How do I define a function in Python?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0038",
+                    "controlflow_chunk_0037",
+                    "controlflow_chunk_0046"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0060",
+                    "controlflow_chunk_0007",
+                    "errors_chunk_0032",
+                    "classes_chunk_0080",
+                    "classes_chunk_0008",
+                    "classes_chunk_0011",
+                    "classes_chunk_0037",
+                    "datastructures_chunk_0055",
+                    "controlflow_chunk_0051",
+                    "standard_library_advanced_chunk_0013"
+                ],
+                "latency_ms": 10.101341999870783,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "query_id": "q010",
+                "query": "How can I remove duplicate elements from a collection?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0056",
+                    "datastructures_chunk_0038",
+                    "datastructures_chunk_0039",
+                    "datastructures_chunk_0040",
+                    "datastructures_chunk_0057"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0038",
+                    "datastructures_chunk_0056",
+                    "standard_library_advanced_chunk_0025",
+                    "datastructures_chunk_0039",
+                    "controlflow_chunk_0005",
+                    "classes_chunk_0079",
+                    "datastructures_chunk_0029",
+                    "introduction_chunk_0036",
+                    "datastructures_chunk_0002",
+                    "standard_library_advanced_chunk_0026"
+                ],
+                "latency_ms": 12.599348000549071,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 0.6,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q011",
+                "query": "How can I execute cleanup code even when an error occurs?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "errors_chunk_0034",
+                    "errors_chunk_0033",
+                    "errors_chunk_0035",
+                    "errors_chunk_0041",
+                    "errors_chunk_0043",
+                    "file_handling_chunk_0031"
+                ],
+                "retrieved_chunk_ids": [
+                    "errors_chunk_0003",
+                    "errors_chunk_0034",
+                    "controlflow_chunk_0018",
+                    "file_handling_chunk_0049",
+                    "errors_chunk_0055",
+                    "errors_chunk_0026",
+                    "standard_library_advanced_chunk_0016",
+                    "standard_library_chunk_0007",
+                    "errors_chunk_0035",
+                    "classes_chunk_0074"
+                ],
+                "latency_ms": 16.282827999930305,
+                "hit_at_3": 1,
+                "recall_at_3": 0.16666666666666666,
+                "recall_at_10": 0.3333333333333333,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q012",
+                "query": "How can I save structured Python data to a file and load it again?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "file_handling_chunk_0047",
+                    "file_handling_chunk_0046",
+                    "file_handling_chunk_0044",
+                    "file_handling_chunk_0045",
+                    "file_handling_chunk_0048"
+                ],
+                "retrieved_chunk_ids": [
+                    "file_handling_chunk_0043",
+                    "classes_chunk_0050",
+                    "file_handling_chunk_0047",
+                    "file_handling_chunk_0044",
+                    "standard_library_advanced_chunk_0013",
+                    "file_handling_chunk_0042",
+                    "modules_chunk_0001",
+                    "classes_chunk_0008",
+                    "introduction_chunk_0023",
+                    "file_handling_chunk_0034"
+                ],
+                "latency_ms": 16.11101199978293,
+                "hit_at_3": 1,
+                "recall_at_3": 0.2,
+                "recall_at_10": 0.4,
+                "reciprocal_rank": 0.3333333333333333
+            },
+            {
+                "query_id": "q013",
+                "query": "How can I make a class produce values one at a time instead of all at once?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "classes_chunk_0081",
+                    "classes_chunk_0082",
+                    "classes_chunk_0079",
+                    "classes_chunk_0083",
+                    "classes_chunk_0084",
+                    "classes_chunk_0085"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0052",
+                    "classes_chunk_0079",
+                    "classes_chunk_0067",
+                    "classes_chunk_0066",
+                    "controlflow_chunk_0051",
+                    "datastructures_chunk_0053",
+                    "classes_chunk_0070",
+                    "controlflow_chunk_0007",
+                    "errors_chunk_0012",
+                    "classes_chunk_0020"
+                ],
+                "latency_ms": 16.523837000022468,
+                "hit_at_3": 1,
+                "recall_at_3": 0.16666666666666666,
+                "recall_at_10": 0.16666666666666666,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q014",
+                "query": "How can I find files whose names match a particular pattern?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "standard_library_chunk_0004"
+                ],
+                "retrieved_chunk_ids": [
+                    "classes_chunk_0016",
+                    "classes_chunk_0022",
+                    "controlflow_chunk_0029",
+                    "controlflow_chunk_0024",
+                    "controlflow_chunk_0003",
+                    "controlflow_chunk_0023",
+                    "controlflow_chunk_0036",
+                    "controlflow_chunk_0031",
+                    "controlflow_chunk_0025",
+                    "controlflow_chunk_0026"
+                ],
+                "latency_ms": 9.105237000767374,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "query_id": "q015",
+                "query": "How can I perform accurate decimal calculations for financial applications?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "standard_library_advanced_chunk_0033",
+                    "standard_library_advanced_chunk_0034",
+                    "standard_library_advanced_chunk_0035",
+                    "standard_library_advanced_chunk_0036",
+                    "standard_library_advanced_chunk_0037"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0033",
+                    "standard_library_advanced_chunk_0036",
+                    "standard_library_advanced_chunk_0034",
+                    "standard_library_advanced_chunk_0035",
+                    "standard_library_advanced_chunk_0032",
+                    "file_handling_chunk_0005",
+                    "file_handling_chunk_0011",
+                    "standard_library_advanced_chunk_0037",
+                    "standard_library_advanced_chunk_0013",
+                    "introduction_chunk_0004"
+                ],
+                "latency_ms": 1.7221079997398192,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q016",
+                "query": "How can I make a Python file behave differently when executed directly rather than imported?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "modules_chunk_0015",
+                    "modules_chunk_0016"
+                ],
+                "retrieved_chunk_ids": [
+                    "modules_chunk_0015",
+                    "modules_chunk_0016",
+                    "modules_chunk_0003",
+                    "classes_chunk_0061",
+                    "classes_chunk_0005",
+                    "modules_chunk_0007",
+                    "modules_chunk_0045",
+                    "standard_library_advanced_chunk_0028",
+                    "introduction_chunk_0044",
+                    "classes_chunk_0051"
+                ],
+                "latency_ms": 18.084586999975727,
+                "hit_at_3": 1,
+                "recall_at_3": 1.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q017",
+                "query": "What is the difference between class variables and instance variables?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "classes_chunk_0043",
+                    "classes_chunk_0044",
+                    "classes_chunk_0045",
+                    "classes_chunk_0046"
+                ],
+                "retrieved_chunk_ids": [
+                    "classes_chunk_0042",
+                    "classes_chunk_0043",
+                    "classes_chunk_0085",
+                    "classes_chunk_0035",
+                    "classes_chunk_0036",
+                    "classes_chunk_0051",
+                    "controlflow_chunk_0029",
+                    "modules_chunk_0009",
+                    "controlflow_chunk_0041",
+                    "classes_chunk_0068"
+                ],
+                "latency_ms": 10.242866000226059,
+                "hit_at_3": 1,
+                "recall_at_3": 0.25,
+                "recall_at_10": 0.25,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q018",
+                "query": "What is the difference between positional-only and keyword-only parameters?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0066",
+                    "controlflow_chunk_0067",
+                    "controlflow_chunk_0064",
+                    "controlflow_chunk_0068",
+                    "controlflow_chunk_0070",
+                    "controlflow_chunk_0071",
+                    "controlflow_chunk_0079"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0066",
+                    "controlflow_chunk_0067",
+                    "controlflow_chunk_0065",
+                    "controlflow_chunk_0070",
+                    "controlflow_chunk_0064",
+                    "controlflow_chunk_0076",
+                    "controlflow_chunk_0069",
+                    "controlflow_chunk_0073",
+                    "controlflow_chunk_0075",
+                    "controlflow_chunk_0079"
+                ],
+                "latency_ms": 8.890438999515027,
+                "hit_at_3": 1,
+                "recall_at_3": 0.2857142857142857,
+                "recall_at_10": 0.7142857142857143,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q019",
+                "query": "Why are lists inefficient when used as queues?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0011",
+                    "datastructures_chunk_0012"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0025",
+                    "datastructures_chunk_0010",
+                    "classes_chunk_0056",
+                    "introduction_chunk_0030",
+                    "datastructures_chunk_0034",
+                    "standard_library_advanced_chunk_0029",
+                    "datastructures_chunk_0045",
+                    "datastructures_chunk_0026",
+                    "datastructures_chunk_0035",
+                    "controlflow_chunk_0079"
+                ],
+                "latency_ms": 8.519398000316869,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "query_id": "q020",
+                "query": "How does Python search for an exception handler when an exception occurs?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "errors_chunk_0010",
+                    "errors_chunk_0011",
+                    "errors_chunk_0012",
+                    "errors_chunk_0014",
+                    "errors_chunk_0022",
+                    "errors_chunk_0019"
+                ],
+                "retrieved_chunk_ids": [
+                    "errors_chunk_0011",
+                    "errors_chunk_0035",
+                    "errors_chunk_0034",
+                    "errors_chunk_0010",
+                    "controlflow_chunk_0018",
+                    "errors_chunk_0020",
+                    "errors_chunk_0014",
+                    "errors_chunk_0026",
+                    "classes_chunk_0079",
+                    "errors_chunk_0055"
+                ],
+                "latency_ms": 1.80199900023581,
+                "hit_at_3": 1,
+                "recall_at_3": 0.16666666666666666,
+                "recall_at_10": 0.5,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q021",
+                "query": "What is the difference between text mode and binary mode when opening files?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "file_handling_chunk_0029",
+                    "file_handling_chunk_0030",
+                    "file_handling_chunk_0031",
+                    "file_handling_chunk_0034",
+                    "file_handling_chunk_0038"
+                ],
+                "retrieved_chunk_ids": [
+                    "file_handling_chunk_0030",
+                    "file_handling_chunk_0029",
+                    "file_handling_chunk_0039",
+                    "file_handling_chunk_0031",
+                    "file_handling_chunk_0035",
+                    "file_handling_chunk_0034",
+                    "file_handling_chunk_0038",
+                    "file_handling_chunk_0047",
+                    "file_handling_chunk_0028",
+                    "file_handling_chunk_0027"
+                ],
+                "latency_ms": 13.787410000077216,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q022",
+                "query": "How does Python distinguish division from floor division?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "introduction_chunk_0006",
+                    "introduction_chunk_0005"
+                ],
+                "retrieved_chunk_ids": [
+                    "introduction_chunk_0006",
+                    "introduction_chunk_0005",
+                    "errors_chunk_0004",
+                    "errors_chunk_0038",
+                    "introduction_chunk_0007",
+                    "errors_chunk_0039",
+                    "errors_chunk_0022",
+                    "errors_chunk_0023",
+                    "modules_chunk_0022",
+                    "modules_chunk_0023"
+                ],
+                "latency_ms": 1.191977000416955,
+                "hit_at_3": 1,
+                "recall_at_3": 1.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q023",
+                "query": "How do I repeat something a certain number of times?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0007",
+                    "controlflow_chunk_0008",
+                    "controlflow_chunk_0009",
+                    "controlflow_chunk_0010"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0007",
+                    "controlflow_chunk_0051",
+                    "introduction_chunk_0001",
+                    "controlflow_chunk_0052",
+                    "datastructures_chunk_0005",
+                    "classes_chunk_0008",
+                    "controlflow_chunk_0017",
+                    "errors_chunk_0048",
+                    "standard_library_chunk_0015",
+                    "errors_chunk_0032"
+                ],
+                "latency_ms": 9.892038000543835,
+                "hit_at_3": 1,
+                "recall_at_3": 0.25,
+                "recall_at_10": 0.25,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q024",
+                "query": "How can I store information using names instead of numeric positions?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0044",
+                    "datastructures_chunk_0045",
+                    "datastructures_chunk_0046",
+                    "datastructures_chunk_0048",
+                    "datastructures_chunk_0047"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0013",
+                    "controlflow_chunk_0040",
+                    "file_handling_chunk_0004",
+                    "modules_chunk_0020",
+                    "classes_chunk_0005",
+                    "file_handling_chunk_0034",
+                    "errors_chunk_0047",
+                    "errors_chunk_0055",
+                    "classes_chunk_0009",
+                    "introduction_chunk_0016"
+                ],
+                "latency_ms": 12.698237000222434,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "query_id": "q025",
+                "query": "How do I measure how fast my Python code runs?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "standard_library_chunk_0019",
+                    "standard_library_chunk_0020"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0016",
+                    "introduction_chunk_0023",
+                    "classes_chunk_0023",
+                    "classes_chunk_0008",
+                    "file_handling_chunk_0013",
+                    "standard_library_advanced_chunk_0013",
+                    "file_handling_chunk_0004",
+                    "file_handling_chunk_0005",
+                    "modules_chunk_0016",
+                    "introduction_chunk_0024"
+                ],
+                "latency_ms": 1.496709999628365,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "query_id": "q026",
+                "query": "How can I run multiple tasks at the same time?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "standard_library_advanced_chunk_0016",
+                    "standard_library_advanced_chunk_0017",
+                    "standard_library_advanced_chunk_0015",
+                    "standard_library_advanced_chunk_0018",
+                    "standard_library_advanced_chunk_0019"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0016",
+                    "datastructures_chunk_0053",
+                    "standard_library_advanced_chunk_0015",
+                    "classes_chunk_0006",
+                    "classes_chunk_0020",
+                    "introduction_chunk_0043",
+                    "errors_chunk_0023",
+                    "classes_chunk_0079",
+                    "errors_chunk_0022",
+                    "datastructures_chunk_0052"
+                ],
+                "latency_ms": 12.722362999738834,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 0.4,
+                "reciprocal_rank": 1.0
+            }
+        ],
+        "Dense": [
+            {
+                "query_id": "q001",
+                "query": "What is multiple inheritance in Python?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "classes_chunk_0063",
+                    "classes_chunk_0064",
+                    "classes_chunk_0067",
+                    "classes_chunk_0065",
+                    "classes_chunk_0002"
+                ],
+                "retrieved_chunk_ids": [
+                    "classes_chunk_0068",
+                    "classes_chunk_0002",
+                    "classes_chunk_0063",
+                    "classes_chunk_0001",
+                    "classes_chunk_0062",
+                    "classes_chunk_0008",
+                    "classes_chunk_0043",
+                    "classes_chunk_0033",
+                    "classes_chunk_0056",
+                    "classes_chunk_0061"
+                ],
+                "latency_ms": 100.07282500009751,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 0.4,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q002",
+                "query": "What is a lambda expression in Python?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0083",
+                    "controlflow_chunk_0084",
+                    "controlflow_chunk_0085"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0083",
+                    "controlflow_chunk_0084",
+                    "controlflow_chunk_0082",
+                    "controlflow_chunk_0021",
+                    "controlflow_chunk_0090",
+                    "controlflow_chunk_0002",
+                    "controlflow_chunk_0046",
+                    "controlflow_chunk_0054",
+                    "classes_chunk_0052",
+                    "datastructures_chunk_0021"
+                ],
+                "latency_ms": 98.71147100056987,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6666666666666666,
+                "recall_at_10": 0.6666666666666666,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q003",
+                "query": "What are list comprehensions?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0015",
+                    "datastructures_chunk_0016",
+                    "datastructures_chunk_0013",
+                    "datastructures_chunk_0014",
+                    "datastructures_chunk_0018"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0022",
+                    "datastructures_chunk_0042",
+                    "datastructures_chunk_0013",
+                    "datastructures_chunk_0036",
+                    "datastructures_chunk_0035",
+                    "datastructures_chunk_0043",
+                    "datastructures_chunk_0021",
+                    "datastructures_chunk_0001",
+                    "datastructures_chunk_0031",
+                    "controlflow_chunk_0010"
+                ],
+                "latency_ms": 179.32820199985144,
+                "hit_at_3": 1,
+                "recall_at_3": 0.2,
+                "recall_at_10": 0.2,
+                "reciprocal_rank": 0.3333333333333333
+            },
+            {
+                "query_id": "q004",
+                "query": "What is exception chaining?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "errors_chunk_0026",
+                    "errors_chunk_0028",
+                    "errors_chunk_0029",
+                    "errors_chunk_0030",
+                    "errors_chunk_0027"
+                ],
+                "retrieved_chunk_ids": [
+                    "errors_chunk_0035",
+                    "errors_chunk_0052",
+                    "errors_chunk_0053",
+                    "errors_chunk_0032",
+                    "errors_chunk_0012",
+                    "errors_chunk_0017",
+                    "errors_chunk_0007",
+                    "errors_chunk_0031",
+                    "errors_chunk_0011",
+                    "errors_chunk_0051"
+                ],
+                "latency_ms": 13.26287499978207,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "query_id": "q005",
+                "query": "What are formatted string literals?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "file_handling_chunk_0011",
+                    "file_handling_chunk_0012",
+                    "file_handling_chunk_0003",
+                    "file_handling_chunk_0002",
+                    "introduction_chunk_0029"
+                ],
+                "retrieved_chunk_ids": [
+                    "file_handling_chunk_0015",
+                    "introduction_chunk_0029",
+                    "file_handling_chunk_0016",
+                    "file_handling_chunk_0010",
+                    "introduction_chunk_0018",
+                    "introduction_chunk_0003",
+                    "introduction_chunk_0014",
+                    "file_handling_chunk_0003",
+                    "file_handling_chunk_0001",
+                    "controlflow_chunk_0039"
+                ],
+                "latency_ms": 71.68176800041692,
+                "hit_at_3": 1,
+                "recall_at_3": 0.2,
+                "recall_at_10": 0.4,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q006",
+                "query": "What is the Python module search path?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "modules_chunk_0017",
+                    "modules_chunk_0018",
+                    "modules_chunk_0019",
+                    "modules_chunk_0028",
+                    "modules_chunk_0029"
+                ],
+                "retrieved_chunk_ids": [
+                    "modules_chunk_0017",
+                    "modules_chunk_0018",
+                    "modules_chunk_0028",
+                    "modules_chunk_0046",
+                    "modules_chunk_0019",
+                    "classes_chunk_0020",
+                    "standard_library_chunk_0003",
+                    "modules_chunk_0027",
+                    "modules_chunk_0040",
+                    "modules_chunk_0003"
+                ],
+                "latency_ms": 49.82469599963224,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6,
+                "recall_at_10": 0.8,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q007",
+                "query": "What is the purpose of the logging module?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "standard_library_advanced_chunk_0020",
+                    "standard_library_advanced_chunk_0021",
+                    "standard_library_advanced_chunk_0022"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0020",
+                    "standard_library_advanced_chunk_0022",
+                    "standard_library_advanced_chunk_0019",
+                    "standard_library_advanced_chunk_0021",
+                    "standard_library_chunk_0008",
+                    "modules_chunk_0017",
+                    "modules_chunk_0027",
+                    "controlflow_chunk_0020",
+                    "modules_chunk_0026",
+                    "standard_library_chunk_0001"
+                ],
+                "latency_ms": 245.1750539994464,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6666666666666666,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q008",
+                "query": "What is tab completion in the Python interpreter?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "interactive_chunk_0002",
+                    "interactive_chunk_0003"
+                ],
+                "retrieved_chunk_ids": [
+                    "interactive_chunk_0002",
+                    "interactive_chunk_0001",
+                    "interactive_chunk_0005",
+                    "interactive_chunk_0003",
+                    "controlflow_chunk_0093",
+                    "introduction_chunk_0042",
+                    "controlflow_chunk_0059",
+                    "introduction_chunk_0001",
+                    "introduction_chunk_0002",
+                    "modules_chunk_0036"
+                ],
+                "latency_ms": 374.90609799988306,
+                "hit_at_3": 1,
+                "recall_at_3": 0.5,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q009",
+                "query": "How do I define a function in Python?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0038",
+                    "controlflow_chunk_0037",
+                    "controlflow_chunk_0046"
+                ],
+                "retrieved_chunk_ids": [
+                    "classes_chunk_0052",
+                    "controlflow_chunk_0095",
+                    "controlflow_chunk_0064",
+                    "classes_chunk_0053",
+                    "controlflow_chunk_0063",
+                    "classes_chunk_0040",
+                    "controlflow_chunk_0043",
+                    "controlflow_chunk_0038",
+                    "controlflow_chunk_0054",
+                    "classes_chunk_0020"
+                ],
+                "latency_ms": 126.25605199991696,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.3333333333333333,
+                "reciprocal_rank": 0.125
+            },
+            {
+                "query_id": "q010",
+                "query": "How can I remove duplicate elements from a collection?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0056",
+                    "datastructures_chunk_0038",
+                    "datastructures_chunk_0039",
+                    "datastructures_chunk_0040",
+                    "datastructures_chunk_0057"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0040",
+                    "datastructures_chunk_0039",
+                    "controlflow_chunk_0006",
+                    "datastructures_chunk_0056",
+                    "datastructures_chunk_0029",
+                    "controlflow_chunk_0005",
+                    "datastructures_chunk_0011",
+                    "datastructures_chunk_0003",
+                    "datastructures_chunk_0007",
+                    "datastructures_chunk_0006"
+                ],
+                "latency_ms": 65.29576599950815,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 0.6,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q011",
+                "query": "How can I execute cleanup code even when an error occurs?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "errors_chunk_0034",
+                    "errors_chunk_0033",
+                    "errors_chunk_0035",
+                    "errors_chunk_0041",
+                    "errors_chunk_0043",
+                    "file_handling_chunk_0031"
+                ],
+                "retrieved_chunk_ids": [
+                    "errors_chunk_0033",
+                    "errors_chunk_0044",
+                    "errors_chunk_0041",
+                    "errors_chunk_0055",
+                    "errors_chunk_0057",
+                    "errors_chunk_0046",
+                    "errors_chunk_0022",
+                    "errors_chunk_0050",
+                    "errors_chunk_0058",
+                    "errors_chunk_0023"
+                ],
+                "latency_ms": 545.369479999863,
+                "hit_at_3": 1,
+                "recall_at_3": 0.3333333333333333,
+                "recall_at_10": 0.3333333333333333,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q012",
+                "query": "How can I save structured Python data to a file and load it again?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "file_handling_chunk_0047",
+                    "file_handling_chunk_0046",
+                    "file_handling_chunk_0044",
+                    "file_handling_chunk_0045",
+                    "file_handling_chunk_0048"
+                ],
+                "retrieved_chunk_ids": [
+                    "file_handling_chunk_0044",
+                    "file_handling_chunk_0047",
+                    "file_handling_chunk_0046",
+                    "file_handling_chunk_0043",
+                    "file_handling_chunk_0039",
+                    "file_handling_chunk_0032",
+                    "standard_library_advanced_chunk_0017",
+                    "standard_library_advanced_chunk_0014",
+                    "file_handling_chunk_0038",
+                    "file_handling_chunk_0042"
+                ],
+                "latency_ms": 591.3723369994841,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6,
+                "recall_at_10": 0.6,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q013",
+                "query": "How can I make a class produce values one at a time instead of all at once?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "classes_chunk_0081",
+                    "classes_chunk_0082",
+                    "classes_chunk_0079",
+                    "classes_chunk_0083",
+                    "classes_chunk_0084",
+                    "classes_chunk_0085"
+                ],
+                "retrieved_chunk_ids": [
+                    "classes_chunk_0076",
+                    "classes_chunk_0045",
+                    "classes_chunk_0046",
+                    "classes_chunk_0043",
+                    "classes_chunk_0047",
+                    "classes_chunk_0081",
+                    "classes_chunk_0001",
+                    "classes_chunk_0073",
+                    "classes_chunk_0033",
+                    "classes_chunk_0048"
+                ],
+                "latency_ms": 69.55716799984657,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.16666666666666666,
+                "reciprocal_rank": 0.16666666666666666
+            },
+            {
+                "query_id": "q014",
+                "query": "How can I find files whose names match a particular pattern?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "standard_library_chunk_0004"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_chunk_0004",
+                    "controlflow_chunk_0024",
+                    "standard_library_advanced_chunk_0011",
+                    "controlflow_chunk_0030",
+                    "controlflow_chunk_0028",
+                    "standard_library_advanced_chunk_0010",
+                    "standard_library_chunk_0003",
+                    "errors_chunk_0047",
+                    "controlflow_chunk_0029",
+                    "standard_library_chunk_0009"
+                ],
+                "latency_ms": 53.169546000390255,
+                "hit_at_3": 1,
+                "recall_at_3": 1.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q015",
+                "query": "How can I perform accurate decimal calculations for financial applications?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "standard_library_advanced_chunk_0033",
+                    "standard_library_advanced_chunk_0034",
+                    "standard_library_advanced_chunk_0035",
+                    "standard_library_advanced_chunk_0036",
+                    "standard_library_advanced_chunk_0037"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0034",
+                    "standard_library_advanced_chunk_0035",
+                    "standard_library_advanced_chunk_0033",
+                    "standard_library_advanced_chunk_0036",
+                    "standard_library_advanced_chunk_0037",
+                    "introduction_chunk_0009",
+                    "file_handling_chunk_0011",
+                    "file_handling_chunk_0026",
+                    "standard_library_chunk_0012",
+                    "introduction_chunk_0005"
+                ],
+                "latency_ms": 25.95788599955995,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q016",
+                "query": "How can I make a Python file behave differently when executed directly rather than imported?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "modules_chunk_0015",
+                    "modules_chunk_0016"
+                ],
+                "retrieved_chunk_ids": [
+                    "modules_chunk_0046",
+                    "modules_chunk_0016",
+                    "standard_library_advanced_chunk_0017",
+                    "standard_library_chunk_0023",
+                    "modules_chunk_0015",
+                    "modules_chunk_0007",
+                    "modules_chunk_0002",
+                    "modules_chunk_0054",
+                    "errors_chunk_0019",
+                    "modules_chunk_0014"
+                ],
+                "latency_ms": 94.22746600012033,
+                "hit_at_3": 1,
+                "recall_at_3": 0.5,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q017",
+                "query": "What is the difference between class variables and instance variables?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "classes_chunk_0043",
+                    "classes_chunk_0044",
+                    "classes_chunk_0045",
+                    "classes_chunk_0046"
+                ],
+                "retrieved_chunk_ids": [
+                    "classes_chunk_0043",
+                    "classes_chunk_0042",
+                    "classes_chunk_0001",
+                    "classes_chunk_0033",
+                    "classes_chunk_0053",
+                    "classes_chunk_0035",
+                    "classes_chunk_0002",
+                    "classes_chunk_0068",
+                    "classes_chunk_0032",
+                    "classes_chunk_0056"
+                ],
+                "latency_ms": 65.64875799995207,
+                "hit_at_3": 1,
+                "recall_at_3": 0.25,
+                "recall_at_10": 0.25,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q018",
+                "query": "What is the difference between positional-only and keyword-only parameters?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0066",
+                    "controlflow_chunk_0067",
+                    "controlflow_chunk_0064",
+                    "controlflow_chunk_0068",
+                    "controlflow_chunk_0070",
+                    "controlflow_chunk_0071",
+                    "controlflow_chunk_0079"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0065",
+                    "controlflow_chunk_0076",
+                    "controlflow_chunk_0067",
+                    "controlflow_chunk_0066",
+                    "controlflow_chunk_0064",
+                    "controlflow_chunk_0075",
+                    "controlflow_chunk_0063",
+                    "controlflow_chunk_0060",
+                    "controlflow_chunk_0068",
+                    "controlflow_chunk_0077"
+                ],
+                "latency_ms": 54.226460999416304,
+                "hit_at_3": 1,
+                "recall_at_3": 0.14285714285714285,
+                "recall_at_10": 0.5714285714285714,
+                "reciprocal_rank": 0.3333333333333333
+            },
+            {
+                "query_id": "q019",
+                "query": "Why are lists inefficient when used as queues?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0011",
+                    "datastructures_chunk_0012"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0011",
+                    "datastructures_chunk_0012",
+                    "datastructures_chunk_0013",
+                    "datastructures_chunk_0010",
+                    "standard_library_advanced_chunk_0029",
+                    "standard_library_advanced_chunk_0028",
+                    "controlflow_chunk_0010",
+                    "datastructures_chunk_0035",
+                    "introduction_chunk_0031",
+                    "standard_library_advanced_chunk_0027"
+                ],
+                "latency_ms": 53.7229199999274,
+                "hit_at_3": 1,
+                "recall_at_3": 1.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q020",
+                "query": "How does Python search for an exception handler when an exception occurs?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "errors_chunk_0010",
+                    "errors_chunk_0011",
+                    "errors_chunk_0012",
+                    "errors_chunk_0014",
+                    "errors_chunk_0022",
+                    "errors_chunk_0019"
+                ],
+                "retrieved_chunk_ids": [
+                    "errors_chunk_0022",
+                    "errors_chunk_0025",
+                    "errors_chunk_0019",
+                    "errors_chunk_0012",
+                    "errors_chunk_0011",
+                    "errors_chunk_0015",
+                    "errors_chunk_0018",
+                    "errors_chunk_0047",
+                    "errors_chunk_0004",
+                    "errors_chunk_0017"
+                ],
+                "latency_ms": 63.72745200042118,
+                "hit_at_3": 1,
+                "recall_at_3": 0.3333333333333333,
+                "recall_at_10": 0.6666666666666666,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q021",
+                "query": "What is the difference between text mode and binary mode when opening files?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "file_handling_chunk_0029",
+                    "file_handling_chunk_0030",
+                    "file_handling_chunk_0031",
+                    "file_handling_chunk_0034",
+                    "file_handling_chunk_0038"
+                ],
+                "retrieved_chunk_ids": [
+                    "file_handling_chunk_0029",
+                    "file_handling_chunk_0030",
+                    "file_handling_chunk_0031",
+                    "file_handling_chunk_0035",
+                    "file_handling_chunk_0028",
+                    "file_handling_chunk_0027",
+                    "file_handling_chunk_0036",
+                    "file_handling_chunk_0034",
+                    "file_handling_chunk_0041",
+                    "file_handling_chunk_0001"
+                ],
+                "latency_ms": 63.0817470000693,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6,
+                "recall_at_10": 0.8,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q022",
+                "query": "How does Python distinguish division from floor division?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "introduction_chunk_0006",
+                    "introduction_chunk_0005"
+                ],
+                "retrieved_chunk_ids": [
+                    "introduction_chunk_0006",
+                    "introduction_chunk_0005",
+                    "introduction_chunk_0007",
+                    "errors_chunk_0038",
+                    "errors_chunk_0039",
+                    "standard_library_advanced_chunk_0035",
+                    "introduction_chunk_0041",
+                    "introduction_chunk_0004",
+                    "introduction_chunk_0040",
+                    "classes_chunk_0063"
+                ],
+                "latency_ms": 7.942057000036584,
+                "hit_at_3": 1,
+                "recall_at_3": 1.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q023",
+                "query": "How do I repeat something a certain number of times?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0007",
+                    "controlflow_chunk_0008",
+                    "controlflow_chunk_0009",
+                    "controlflow_chunk_0010"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0007",
+                    "datastructures_chunk_0054",
+                    "controlflow_chunk_0049",
+                    "datastructures_chunk_0053",
+                    "controlflow_chunk_0012",
+                    "modules_chunk_0004",
+                    "classes_chunk_0083",
+                    "controlflow_chunk_0050",
+                    "controlflow_chunk_0016",
+                    "controlflow_chunk_0004"
+                ],
+                "latency_ms": 78.37866499994561,
+                "hit_at_3": 1,
+                "recall_at_3": 0.25,
+                "recall_at_10": 0.25,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q024",
+                "query": "How can I store information using names instead of numeric positions?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0044",
+                    "datastructures_chunk_0045",
+                    "datastructures_chunk_0046",
+                    "datastructures_chunk_0048",
+                    "datastructures_chunk_0047"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0028",
+                    "file_handling_chunk_0043",
+                    "controlflow_chunk_0077",
+                    "file_handling_chunk_0006",
+                    "file_handling_chunk_0044",
+                    "file_handling_chunk_0018",
+                    "classes_chunk_0075",
+                    "file_handling_chunk_0012",
+                    "introduction_chunk_0010",
+                    "file_handling_chunk_0020"
+                ],
+                "latency_ms": 63.417260000278475,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "query_id": "q025",
+                "query": "How do I measure how fast my Python code runs?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "standard_library_chunk_0019",
+                    "standard_library_chunk_0020"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_chunk_0018",
+                    "standard_library_chunk_0019",
+                    "standard_library_chunk_0020",
+                    "modules_chunk_0025",
+                    "standard_library_chunk_0021",
+                    "controlflow_chunk_0004",
+                    "standard_library_chunk_0022",
+                    "standard_library_chunk_0024",
+                    "modules_chunk_0023",
+                    "standard_library_chunk_0012"
+                ],
+                "latency_ms": 7.663742999284295,
+                "hit_at_3": 1,
+                "recall_at_3": 1.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q026",
+                "query": "How can I run multiple tasks at the same time?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "standard_library_advanced_chunk_0016",
+                    "standard_library_advanced_chunk_0017",
+                    "standard_library_advanced_chunk_0015",
+                    "standard_library_advanced_chunk_0018",
+                    "standard_library_advanced_chunk_0019"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0016",
+                    "standard_library_advanced_chunk_0018",
+                    "standard_library_advanced_chunk_0019",
+                    "standard_library_advanced_chunk_0017",
+                    "standard_library_advanced_chunk_0015",
+                    "modules_chunk_0002",
+                    "errors_chunk_0044",
+                    "standard_library_advanced_chunk_0029",
+                    "modules_chunk_0001",
+                    "datastructures_chunk_0054"
+                ],
+                "latency_ms": 68.67007599976205,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            }
+        ],
+        "Hybrid": [
+            {
+                "query_id": "q001",
+                "query": "What is multiple inheritance in Python?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "classes_chunk_0063",
+                    "classes_chunk_0064",
+                    "classes_chunk_0067",
+                    "classes_chunk_0065",
+                    "classes_chunk_0002"
+                ],
+                "retrieved_chunk_ids": [
+                    "classes_chunk_0068",
+                    "classes_chunk_0063",
+                    "classes_chunk_0002",
+                    "classes_chunk_0062",
+                    "classes_chunk_0066",
+                    "classes_chunk_0065",
+                    "classes_chunk_0001",
+                    "classes_chunk_0008",
+                    "datastructures_chunk_0054",
+                    "classes_chunk_0043"
+                ],
+                "latency_ms": 88.81269200082897,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 0.6,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q002",
+                "query": "What is a lambda expression in Python?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0083",
+                    "controlflow_chunk_0084",
+                    "controlflow_chunk_0085"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0084",
+                    "controlflow_chunk_0083",
+                    "controlflow_chunk_0021",
+                    "datastructures_chunk_0054",
+                    "controlflow_chunk_0082",
+                    "classes_chunk_0015",
+                    "datastructures_chunk_0015",
+                    "controlflow_chunk_0090",
+                    "classes_chunk_0020",
+                    "controlflow_chunk_0002"
+                ],
+                "latency_ms": 88.1491999998616,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6666666666666666,
+                "recall_at_10": 0.6666666666666666,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q003",
+                "query": "What are list comprehensions?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0015",
+                    "datastructures_chunk_0016",
+                    "datastructures_chunk_0013",
+                    "datastructures_chunk_0014",
+                    "datastructures_chunk_0018"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0013",
+                    "datastructures_chunk_0042",
+                    "datastructures_chunk_0021",
+                    "datastructures_chunk_0022",
+                    "datastructures_chunk_0054",
+                    "datastructures_chunk_0036",
+                    "classes_chunk_0086",
+                    "datastructures_chunk_0035",
+                    "classes_chunk_0087",
+                    "datastructures_chunk_0043"
+                ],
+                "latency_ms": 101.24159600036364,
+                "hit_at_3": 1,
+                "recall_at_3": 0.2,
+                "recall_at_10": 0.2,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q004",
+                "query": "What is exception chaining?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "errors_chunk_0026",
+                    "errors_chunk_0028",
+                    "errors_chunk_0029",
+                    "errors_chunk_0030",
+                    "errors_chunk_0027"
+                ],
+                "retrieved_chunk_ids": [
+                    "errors_chunk_0031",
+                    "errors_chunk_0007",
+                    "datastructures_chunk_0067",
+                    "errors_chunk_0035",
+                    "errors_chunk_0025",
+                    "errors_chunk_0052",
+                    "errors_chunk_0006",
+                    "errors_chunk_0053",
+                    "datastructures_chunk_0054",
+                    "errors_chunk_0032"
+                ],
+                "latency_ms": 12.983057999917946,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "query_id": "q005",
+                "query": "What are formatted string literals?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "file_handling_chunk_0011",
+                    "file_handling_chunk_0012",
+                    "file_handling_chunk_0003",
+                    "file_handling_chunk_0002",
+                    "introduction_chunk_0029"
+                ],
+                "retrieved_chunk_ids": [
+                    "file_handling_chunk_0010",
+                    "introduction_chunk_0029",
+                    "introduction_chunk_0018",
+                    "file_handling_chunk_0015",
+                    "file_handling_chunk_0011",
+                    "file_handling_chunk_0002",
+                    "file_handling_chunk_0016",
+                    "file_handling_chunk_0022",
+                    "introduction_chunk_0016",
+                    "introduction_chunk_0003"
+                ],
+                "latency_ms": 69.3088070001977,
+                "hit_at_3": 1,
+                "recall_at_3": 0.2,
+                "recall_at_10": 0.6,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q006",
+                "query": "What is the Python module search path?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "modules_chunk_0017",
+                    "modules_chunk_0018",
+                    "modules_chunk_0019",
+                    "modules_chunk_0028",
+                    "modules_chunk_0029"
+                ],
+                "retrieved_chunk_ids": [
+                    "modules_chunk_0018",
+                    "modules_chunk_0017",
+                    "modules_chunk_0019",
+                    "modules_chunk_0028",
+                    "modules_chunk_0046",
+                    "classes_chunk_0020",
+                    "modules_chunk_0020",
+                    "modules_chunk_0016",
+                    "standard_library_chunk_0003",
+                    "modules_chunk_0027"
+                ],
+                "latency_ms": 54.64306100020622,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6,
+                "recall_at_10": 0.8,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q007",
+                "query": "What is the purpose of the logging module?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "standard_library_advanced_chunk_0020",
+                    "standard_library_advanced_chunk_0021",
+                    "standard_library_advanced_chunk_0022"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0020",
+                    "standard_library_advanced_chunk_0019",
+                    "classes_chunk_0019",
+                    "standard_library_advanced_chunk_0022",
+                    "datastructures_chunk_0054",
+                    "standard_library_advanced_chunk_0021",
+                    "classes_chunk_0015",
+                    "standard_library_chunk_0008",
+                    "datastructures_chunk_0011",
+                    "modules_chunk_0017"
+                ],
+                "latency_ms": 219.9085770007514,
+                "hit_at_3": 1,
+                "recall_at_3": 0.3333333333333333,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q008",
+                "query": "What is tab completion in the Python interpreter?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "interactive_chunk_0002",
+                    "interactive_chunk_0003"
+                ],
+                "retrieved_chunk_ids": [
+                    "interactive_chunk_0002",
+                    "interactive_chunk_0005",
+                    "interactive_chunk_0001",
+                    "interactive_chunk_0004",
+                    "interactive_chunk_0003",
+                    "datastructures_chunk_0054",
+                    "controlflow_chunk_0093",
+                    "introduction_chunk_0041",
+                    "introduction_chunk_0042",
+                    "classes_chunk_0020"
+                ],
+                "latency_ms": 170.20830900037254,
+                "hit_at_3": 1,
+                "recall_at_3": 0.5,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q009",
+                "query": "How do I define a function in Python?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0038",
+                    "controlflow_chunk_0037",
+                    "controlflow_chunk_0046"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0060",
+                    "classes_chunk_0052",
+                    "controlflow_chunk_0007",
+                    "controlflow_chunk_0095",
+                    "errors_chunk_0032",
+                    "controlflow_chunk_0064",
+                    "classes_chunk_0080",
+                    "classes_chunk_0053",
+                    "classes_chunk_0008",
+                    "controlflow_chunk_0063"
+                ],
+                "latency_ms": 427.55127399959747,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "query_id": "q010",
+                "query": "How can I remove duplicate elements from a collection?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0056",
+                    "datastructures_chunk_0038",
+                    "datastructures_chunk_0039",
+                    "datastructures_chunk_0040",
+                    "datastructures_chunk_0057"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0056",
+                    "datastructures_chunk_0039",
+                    "controlflow_chunk_0005",
+                    "datastructures_chunk_0029",
+                    "datastructures_chunk_0038",
+                    "datastructures_chunk_0040",
+                    "standard_library_advanced_chunk_0025",
+                    "controlflow_chunk_0006",
+                    "classes_chunk_0079",
+                    "datastructures_chunk_0011"
+                ],
+                "latency_ms": 41.905975000190665,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 0.8,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q011",
+                "query": "How can I execute cleanup code even when an error occurs?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "errors_chunk_0034",
+                    "errors_chunk_0033",
+                    "errors_chunk_0035",
+                    "errors_chunk_0041",
+                    "errors_chunk_0043",
+                    "file_handling_chunk_0031"
+                ],
+                "retrieved_chunk_ids": [
+                    "errors_chunk_0055",
+                    "errors_chunk_0003",
+                    "errors_chunk_0033",
+                    "errors_chunk_0034",
+                    "errors_chunk_0044",
+                    "controlflow_chunk_0018",
+                    "errors_chunk_0041",
+                    "file_handling_chunk_0049",
+                    "errors_chunk_0057",
+                    "errors_chunk_0026"
+                ],
+                "latency_ms": 132.47237399991718,
+                "hit_at_3": 1,
+                "recall_at_3": 0.16666666666666666,
+                "recall_at_10": 0.5,
+                "reciprocal_rank": 0.3333333333333333
+            },
+            {
+                "query_id": "q012",
+                "query": "How can I save structured Python data to a file and load it again?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "file_handling_chunk_0047",
+                    "file_handling_chunk_0046",
+                    "file_handling_chunk_0044",
+                    "file_handling_chunk_0045",
+                    "file_handling_chunk_0048"
+                ],
+                "retrieved_chunk_ids": [
+                    "file_handling_chunk_0043",
+                    "file_handling_chunk_0044",
+                    "file_handling_chunk_0047",
+                    "file_handling_chunk_0042",
+                    "classes_chunk_0050",
+                    "file_handling_chunk_0046",
+                    "standard_library_advanced_chunk_0013",
+                    "file_handling_chunk_0039",
+                    "file_handling_chunk_0032",
+                    "modules_chunk_0001"
+                ],
+                "latency_ms": 177.27944200032653,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 0.6,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q013",
+                "query": "How can I make a class produce values one at a time instead of all at once?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "classes_chunk_0081",
+                    "classes_chunk_0082",
+                    "classes_chunk_0079",
+                    "classes_chunk_0083",
+                    "classes_chunk_0084",
+                    "classes_chunk_0085"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0052",
+                    "classes_chunk_0076",
+                    "classes_chunk_0079",
+                    "classes_chunk_0045",
+                    "classes_chunk_0067",
+                    "classes_chunk_0046",
+                    "classes_chunk_0066",
+                    "classes_chunk_0043",
+                    "controlflow_chunk_0051",
+                    "classes_chunk_0047"
+                ],
+                "latency_ms": 75.6933120001122,
+                "hit_at_3": 1,
+                "recall_at_3": 0.16666666666666666,
+                "recall_at_10": 0.16666666666666666,
+                "reciprocal_rank": 0.3333333333333333
+            },
+            {
+                "query_id": "q014",
+                "query": "How can I find files whose names match a particular pattern?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "standard_library_chunk_0004"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0024",
+                    "controlflow_chunk_0029",
+                    "classes_chunk_0016",
+                    "standard_library_chunk_0004",
+                    "classes_chunk_0022",
+                    "standard_library_advanced_chunk_0011",
+                    "controlflow_chunk_0030",
+                    "controlflow_chunk_0003",
+                    "controlflow_chunk_0028",
+                    "controlflow_chunk_0023"
+                ],
+                "latency_ms": 79.35267999982898,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 0.25
+            },
+            {
+                "query_id": "q015",
+                "query": "How can I perform accurate decimal calculations for financial applications?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "standard_library_advanced_chunk_0033",
+                    "standard_library_advanced_chunk_0034",
+                    "standard_library_advanced_chunk_0035",
+                    "standard_library_advanced_chunk_0036",
+                    "standard_library_advanced_chunk_0037"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0033",
+                    "standard_library_advanced_chunk_0034",
+                    "standard_library_advanced_chunk_0036",
+                    "standard_library_advanced_chunk_0035",
+                    "standard_library_advanced_chunk_0037",
+                    "file_handling_chunk_0011",
+                    "standard_library_advanced_chunk_0032",
+                    "file_handling_chunk_0005",
+                    "introduction_chunk_0009",
+                    "file_handling_chunk_0026"
+                ],
+                "latency_ms": 109.76251400006731,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q016",
+                "query": "How can I make a Python file behave differently when executed directly rather than imported?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "modules_chunk_0015",
+                    "modules_chunk_0016"
+                ],
+                "retrieved_chunk_ids": [
+                    "modules_chunk_0016",
+                    "modules_chunk_0015",
+                    "modules_chunk_0007",
+                    "modules_chunk_0046",
+                    "modules_chunk_0003",
+                    "standard_library_advanced_chunk_0017",
+                    "classes_chunk_0061",
+                    "standard_library_chunk_0023",
+                    "classes_chunk_0005",
+                    "modules_chunk_0045"
+                ],
+                "latency_ms": 105.45677200025239,
+                "hit_at_3": 1,
+                "recall_at_3": 1.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q017",
+                "query": "What is the difference between class variables and instance variables?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "classes_chunk_0043",
+                    "classes_chunk_0044",
+                    "classes_chunk_0045",
+                    "classes_chunk_0046"
+                ],
+                "retrieved_chunk_ids": [
+                    "classes_chunk_0042",
+                    "classes_chunk_0043",
+                    "classes_chunk_0035",
+                    "classes_chunk_0068",
+                    "classes_chunk_0085",
+                    "classes_chunk_0001",
+                    "classes_chunk_0033",
+                    "classes_chunk_0036",
+                    "classes_chunk_0053",
+                    "classes_chunk_0051"
+                ],
+                "latency_ms": 71.88678700003948,
+                "hit_at_3": 1,
+                "recall_at_3": 0.25,
+                "recall_at_10": 0.25,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q018",
+                "query": "What is the difference between positional-only and keyword-only parameters?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0066",
+                    "controlflow_chunk_0067",
+                    "controlflow_chunk_0064",
+                    "controlflow_chunk_0068",
+                    "controlflow_chunk_0070",
+                    "controlflow_chunk_0071",
+                    "controlflow_chunk_0079"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0065",
+                    "controlflow_chunk_0066",
+                    "controlflow_chunk_0067",
+                    "controlflow_chunk_0076",
+                    "controlflow_chunk_0064",
+                    "controlflow_chunk_0075",
+                    "controlflow_chunk_0070",
+                    "controlflow_chunk_0069",
+                    "controlflow_chunk_0063",
+                    "controlflow_chunk_0073"
+                ],
+                "latency_ms": 77.41998100027558,
+                "hit_at_3": 1,
+                "recall_at_3": 0.2857142857142857,
+                "recall_at_10": 0.5714285714285714,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q019",
+                "query": "Why are lists inefficient when used as queues?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0011",
+                    "datastructures_chunk_0012"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0010",
+                    "standard_library_advanced_chunk_0029",
+                    "datastructures_chunk_0035",
+                    "datastructures_chunk_0025",
+                    "datastructures_chunk_0011",
+                    "datastructures_chunk_0012",
+                    "classes_chunk_0056",
+                    "datastructures_chunk_0013",
+                    "introduction_chunk_0030",
+                    "datastructures_chunk_0034"
+                ],
+                "latency_ms": 60.829428999568336,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 0.2
+            },
+            {
+                "query_id": "q020",
+                "query": "How does Python search for an exception handler when an exception occurs?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "errors_chunk_0010",
+                    "errors_chunk_0011",
+                    "errors_chunk_0012",
+                    "errors_chunk_0014",
+                    "errors_chunk_0022",
+                    "errors_chunk_0019"
+                ],
+                "retrieved_chunk_ids": [
+                    "errors_chunk_0011",
+                    "errors_chunk_0022",
+                    "errors_chunk_0035",
+                    "errors_chunk_0025",
+                    "errors_chunk_0034",
+                    "errors_chunk_0019",
+                    "errors_chunk_0010",
+                    "errors_chunk_0012",
+                    "controlflow_chunk_0018",
+                    "errors_chunk_0020"
+                ],
+                "latency_ms": 114.002858999811,
+                "hit_at_3": 1,
+                "recall_at_3": 0.3333333333333333,
+                "recall_at_10": 0.8333333333333334,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q021",
+                "query": "What is the difference between text mode and binary mode when opening files?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "file_handling_chunk_0029",
+                    "file_handling_chunk_0030",
+                    "file_handling_chunk_0031",
+                    "file_handling_chunk_0034",
+                    "file_handling_chunk_0038"
+                ],
+                "retrieved_chunk_ids": [
+                    "file_handling_chunk_0030",
+                    "file_handling_chunk_0029",
+                    "file_handling_chunk_0031",
+                    "file_handling_chunk_0035",
+                    "file_handling_chunk_0028",
+                    "file_handling_chunk_0034",
+                    "file_handling_chunk_0027",
+                    "file_handling_chunk_0039",
+                    "file_handling_chunk_0038",
+                    "file_handling_chunk_0036"
+                ],
+                "latency_ms": 106.38687099981325,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q022",
+                "query": "How does Python distinguish division from floor division?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "introduction_chunk_0006",
+                    "introduction_chunk_0005"
+                ],
+                "retrieved_chunk_ids": [
+                    "introduction_chunk_0006",
+                    "introduction_chunk_0005",
+                    "introduction_chunk_0007",
+                    "errors_chunk_0038",
+                    "errors_chunk_0039",
+                    "errors_chunk_0004",
+                    "standard_library_advanced_chunk_0035",
+                    "errors_chunk_0022",
+                    "introduction_chunk_0041",
+                    "errors_chunk_0023"
+                ],
+                "latency_ms": 8.249893000538577,
+                "hit_at_3": 1,
+                "recall_at_3": 1.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q023",
+                "query": "How do I repeat something a certain number of times?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0007",
+                    "controlflow_chunk_0008",
+                    "controlflow_chunk_0009",
+                    "controlflow_chunk_0010"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0007",
+                    "controlflow_chunk_0051",
+                    "datastructures_chunk_0054",
+                    "introduction_chunk_0001",
+                    "controlflow_chunk_0049",
+                    "controlflow_chunk_0052",
+                    "datastructures_chunk_0053",
+                    "datastructures_chunk_0005",
+                    "controlflow_chunk_0012",
+                    "classes_chunk_0008"
+                ],
+                "latency_ms": 85.70081400011986,
+                "hit_at_3": 1,
+                "recall_at_3": 0.25,
+                "recall_at_10": 0.25,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q024",
+                "query": "How can I store information using names instead of numeric positions?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0044",
+                    "datastructures_chunk_0045",
+                    "datastructures_chunk_0046",
+                    "datastructures_chunk_0048",
+                    "datastructures_chunk_0047"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0013",
+                    "controlflow_chunk_0028",
+                    "controlflow_chunk_0040",
+                    "file_handling_chunk_0043",
+                    "file_handling_chunk_0004",
+                    "controlflow_chunk_0077",
+                    "modules_chunk_0020",
+                    "file_handling_chunk_0006",
+                    "classes_chunk_0005",
+                    "file_handling_chunk_0044"
+                ],
+                "latency_ms": 109.11955299980036,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "query_id": "q025",
+                "query": "How do I measure how fast my Python code runs?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "standard_library_chunk_0019",
+                    "standard_library_chunk_0020"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0016",
+                    "standard_library_chunk_0018",
+                    "introduction_chunk_0023",
+                    "standard_library_chunk_0019",
+                    "classes_chunk_0023",
+                    "standard_library_chunk_0020",
+                    "classes_chunk_0008",
+                    "modules_chunk_0025",
+                    "file_handling_chunk_0013",
+                    "standard_library_chunk_0021"
+                ],
+                "latency_ms": 8.1063779998658,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 0.25
+            },
+            {
+                "query_id": "q026",
+                "query": "How can I run multiple tasks at the same time?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "standard_library_advanced_chunk_0016",
+                    "standard_library_advanced_chunk_0017",
+                    "standard_library_advanced_chunk_0015",
+                    "standard_library_advanced_chunk_0018",
+                    "standard_library_advanced_chunk_0019"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0016",
+                    "standard_library_advanced_chunk_0015",
+                    "datastructures_chunk_0053",
+                    "standard_library_advanced_chunk_0018",
+                    "standard_library_advanced_chunk_0019",
+                    "classes_chunk_0006",
+                    "standard_library_advanced_chunk_0017",
+                    "classes_chunk_0020",
+                    "introduction_chunk_0043",
+                    "modules_chunk_0002"
+                ],
+                "latency_ms": 63.967311999476806,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            }
+        ],
+        "Hybrid + Reranking": [
+            {
+                "query_id": "q001",
+                "query": "What is multiple inheritance in Python?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "classes_chunk_0063",
+                    "classes_chunk_0064",
+                    "classes_chunk_0067",
+                    "classes_chunk_0065",
+                    "classes_chunk_0002"
+                ],
+                "retrieved_chunk_ids": [
+                    "classes_chunk_0068",
+                    "classes_chunk_0063",
+                    "classes_chunk_0002",
+                    "classes_chunk_0066",
+                    "classes_chunk_0062",
+                    "classes_chunk_0065",
+                    "classes_chunk_0001",
+                    "classes_chunk_0008",
+                    "classes_chunk_0043",
+                    "datastructures_chunk_0054"
+                ],
+                "latency_ms": 1881.1228449994815,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 0.6,
+                "reciprocal_rank": 0.5
+            },
+            {
+                "query_id": "q002",
+                "query": "What is a lambda expression in Python?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0083",
+                    "controlflow_chunk_0084",
+                    "controlflow_chunk_0085"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0083",
+                    "controlflow_chunk_0084",
+                    "controlflow_chunk_0021",
+                    "controlflow_chunk_0082",
+                    "classes_chunk_0020",
+                    "datastructures_chunk_0015",
+                    "classes_chunk_0015",
+                    "controlflow_chunk_0090",
+                    "controlflow_chunk_0002",
+                    "datastructures_chunk_0054"
+                ],
+                "latency_ms": 1314.5291999999245,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6666666666666666,
+                "recall_at_10": 0.6666666666666666,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q003",
+                "query": "What are list comprehensions?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0015",
+                    "datastructures_chunk_0016",
+                    "datastructures_chunk_0013",
+                    "datastructures_chunk_0014",
+                    "datastructures_chunk_0018"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0013",
+                    "datastructures_chunk_0022",
+                    "datastructures_chunk_0021",
+                    "datastructures_chunk_0042",
+                    "classes_chunk_0087",
+                    "classes_chunk_0086",
+                    "datastructures_chunk_0043",
+                    "datastructures_chunk_0035",
+                    "datastructures_chunk_0036",
+                    "datastructures_chunk_0054"
+                ],
+                "latency_ms": 1153.7465190003786,
+                "hit_at_3": 1,
+                "recall_at_3": 0.2,
+                "recall_at_10": 0.2,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q004",
+                "query": "What is exception chaining?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "errors_chunk_0026",
+                    "errors_chunk_0028",
+                    "errors_chunk_0029",
+                    "errors_chunk_0030",
+                    "errors_chunk_0027"
+                ],
+                "retrieved_chunk_ids": [
+                    "errors_chunk_0025",
+                    "datastructures_chunk_0067",
+                    "errors_chunk_0031",
+                    "errors_chunk_0032",
+                    "errors_chunk_0007",
+                    "errors_chunk_0006",
+                    "errors_chunk_0053",
+                    "errors_chunk_0035",
+                    "errors_chunk_0052",
+                    "datastructures_chunk_0054"
+                ],
+                "latency_ms": 1031.0044620000554,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "query_id": "q005",
+                "query": "What are formatted string literals?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "file_handling_chunk_0011",
+                    "file_handling_chunk_0012",
+                    "file_handling_chunk_0003",
+                    "file_handling_chunk_0002",
+                    "introduction_chunk_0029"
+                ],
+                "retrieved_chunk_ids": [
+                    "file_handling_chunk_0011",
+                    "file_handling_chunk_0010",
+                    "introduction_chunk_0029",
+                    "file_handling_chunk_0002",
+                    "introduction_chunk_0016",
+                    "introduction_chunk_0018",
+                    "file_handling_chunk_0022",
+                    "introduction_chunk_0003",
+                    "file_handling_chunk_0015",
+                    "file_handling_chunk_0016"
+                ],
+                "latency_ms": 1369.2024990004938,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 0.6,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q006",
+                "query": "What is the Python module search path?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "modules_chunk_0017",
+                    "modules_chunk_0018",
+                    "modules_chunk_0019",
+                    "modules_chunk_0028",
+                    "modules_chunk_0029"
+                ],
+                "retrieved_chunk_ids": [
+                    "modules_chunk_0019",
+                    "modules_chunk_0018",
+                    "modules_chunk_0016",
+                    "modules_chunk_0046",
+                    "modules_chunk_0020",
+                    "modules_chunk_0017",
+                    "modules_chunk_0028",
+                    "classes_chunk_0020",
+                    "modules_chunk_0027",
+                    "standard_library_chunk_0003"
+                ],
+                "latency_ms": 1287.1686250000494,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 0.8,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q007",
+                "query": "What is the purpose of the logging module?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "standard_library_advanced_chunk_0020",
+                    "standard_library_advanced_chunk_0021",
+                    "standard_library_advanced_chunk_0022"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0020",
+                    "standard_library_advanced_chunk_0019",
+                    "standard_library_advanced_chunk_0022",
+                    "standard_library_chunk_0008",
+                    "modules_chunk_0017",
+                    "standard_library_advanced_chunk_0021",
+                    "classes_chunk_0015",
+                    "datastructures_chunk_0011",
+                    "classes_chunk_0019",
+                    "datastructures_chunk_0054"
+                ],
+                "latency_ms": 1608.1535889998122,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6666666666666666,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q008",
+                "query": "What is tab completion in the Python interpreter?",
+                "category": "keyword",
+                "relevant_chunk_ids": [
+                    "interactive_chunk_0002",
+                    "interactive_chunk_0003"
+                ],
+                "retrieved_chunk_ids": [
+                    "interactive_chunk_0002",
+                    "interactive_chunk_0001",
+                    "interactive_chunk_0005",
+                    "interactive_chunk_0003",
+                    "introduction_chunk_0042",
+                    "controlflow_chunk_0093",
+                    "interactive_chunk_0004",
+                    "introduction_chunk_0041",
+                    "classes_chunk_0020",
+                    "datastructures_chunk_0054"
+                ],
+                "latency_ms": 2364.37014799958,
+                "hit_at_3": 1,
+                "recall_at_3": 0.5,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q009",
+                "query": "How do I define a function in Python?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0038",
+                    "controlflow_chunk_0037",
+                    "controlflow_chunk_0046"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0063",
+                    "classes_chunk_0052",
+                    "classes_chunk_0008",
+                    "controlflow_chunk_0064",
+                    "controlflow_chunk_0095",
+                    "classes_chunk_0053",
+                    "controlflow_chunk_0060",
+                    "classes_chunk_0080",
+                    "controlflow_chunk_0007",
+                    "errors_chunk_0032"
+                ],
+                "latency_ms": 2515.2637270002742,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "query_id": "q010",
+                "query": "How can I remove duplicate elements from a collection?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0056",
+                    "datastructures_chunk_0038",
+                    "datastructures_chunk_0039",
+                    "datastructures_chunk_0040",
+                    "datastructures_chunk_0057"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0040",
+                    "datastructures_chunk_0038",
+                    "datastructures_chunk_0039",
+                    "datastructures_chunk_0056",
+                    "datastructures_chunk_0029",
+                    "standard_library_advanced_chunk_0025",
+                    "controlflow_chunk_0005",
+                    "datastructures_chunk_0011",
+                    "controlflow_chunk_0006",
+                    "classes_chunk_0079"
+                ],
+                "latency_ms": 2320.637042999806,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6,
+                "recall_at_10": 0.8,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q011",
+                "query": "How can I execute cleanup code even when an error occurs?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "errors_chunk_0034",
+                    "errors_chunk_0033",
+                    "errors_chunk_0035",
+                    "errors_chunk_0041",
+                    "errors_chunk_0043",
+                    "file_handling_chunk_0031"
+                ],
+                "retrieved_chunk_ids": [
+                    "errors_chunk_0033",
+                    "errors_chunk_0003",
+                    "errors_chunk_0044",
+                    "errors_chunk_0055",
+                    "errors_chunk_0026",
+                    "file_handling_chunk_0049",
+                    "controlflow_chunk_0018",
+                    "errors_chunk_0034",
+                    "errors_chunk_0041",
+                    "errors_chunk_0057"
+                ],
+                "latency_ms": 2512.47538699954,
+                "hit_at_3": 1,
+                "recall_at_3": 0.16666666666666666,
+                "recall_at_10": 0.5,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q012",
+                "query": "How can I save structured Python data to a file and load it again?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "file_handling_chunk_0047",
+                    "file_handling_chunk_0046",
+                    "file_handling_chunk_0044",
+                    "file_handling_chunk_0045",
+                    "file_handling_chunk_0048"
+                ],
+                "retrieved_chunk_ids": [
+                    "file_handling_chunk_0044",
+                    "file_handling_chunk_0043",
+                    "modules_chunk_0001",
+                    "file_handling_chunk_0042",
+                    "file_handling_chunk_0047",
+                    "classes_chunk_0050",
+                    "file_handling_chunk_0046",
+                    "file_handling_chunk_0032",
+                    "standard_library_advanced_chunk_0013",
+                    "file_handling_chunk_0039"
+                ],
+                "latency_ms": 968.1875750002291,
+                "hit_at_3": 1,
+                "recall_at_3": 0.2,
+                "recall_at_10": 0.6,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q013",
+                "query": "How can I make a class produce values one at a time instead of all at once?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "classes_chunk_0081",
+                    "classes_chunk_0082",
+                    "classes_chunk_0079",
+                    "classes_chunk_0083",
+                    "classes_chunk_0084",
+                    "classes_chunk_0085"
+                ],
+                "retrieved_chunk_ids": [
+                    "classes_chunk_0067",
+                    "controlflow_chunk_0052",
+                    "classes_chunk_0066",
+                    "classes_chunk_0079",
+                    "classes_chunk_0076",
+                    "controlflow_chunk_0051",
+                    "classes_chunk_0045",
+                    "classes_chunk_0046",
+                    "classes_chunk_0043",
+                    "classes_chunk_0047"
+                ],
+                "latency_ms": 1104.3101710001793,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.16666666666666666,
+                "reciprocal_rank": 0.25
+            },
+            {
+                "query_id": "q014",
+                "query": "How can I find files whose names match a particular pattern?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "standard_library_chunk_0004"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0029",
+                    "controlflow_chunk_0030",
+                    "controlflow_chunk_0028",
+                    "controlflow_chunk_0024",
+                    "controlflow_chunk_0003",
+                    "controlflow_chunk_0023",
+                    "classes_chunk_0022",
+                    "classes_chunk_0016",
+                    "standard_library_advanced_chunk_0011",
+                    "standard_library_chunk_0004"
+                ],
+                "latency_ms": 1197.1265390002372,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 0.1
+            },
+            {
+                "query_id": "q015",
+                "query": "How can I perform accurate decimal calculations for financial applications?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "standard_library_advanced_chunk_0033",
+                    "standard_library_advanced_chunk_0034",
+                    "standard_library_advanced_chunk_0035",
+                    "standard_library_advanced_chunk_0036",
+                    "standard_library_advanced_chunk_0037"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0033",
+                    "standard_library_advanced_chunk_0034",
+                    "standard_library_advanced_chunk_0036",
+                    "standard_library_advanced_chunk_0035",
+                    "standard_library_advanced_chunk_0037",
+                    "introduction_chunk_0009",
+                    "standard_library_advanced_chunk_0032",
+                    "file_handling_chunk_0005",
+                    "file_handling_chunk_0011",
+                    "file_handling_chunk_0026"
+                ],
+                "latency_ms": 1253.00140499985,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q016",
+                "query": "How can I make a Python file behave differently when executed directly rather than imported?",
+                "category": "semantic",
+                "relevant_chunk_ids": [
+                    "modules_chunk_0015",
+                    "modules_chunk_0016"
+                ],
+                "retrieved_chunk_ids": [
+                    "modules_chunk_0016",
+                    "modules_chunk_0015",
+                    "modules_chunk_0046",
+                    "modules_chunk_0007",
+                    "modules_chunk_0003",
+                    "modules_chunk_0045",
+                    "classes_chunk_0061",
+                    "classes_chunk_0005",
+                    "standard_library_chunk_0023",
+                    "standard_library_advanced_chunk_0017"
+                ],
+                "latency_ms": 1150.0385270001061,
+                "hit_at_3": 1,
+                "recall_at_3": 1.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q017",
+                "query": "What is the difference between class variables and instance variables?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "classes_chunk_0043",
+                    "classes_chunk_0044",
+                    "classes_chunk_0045",
+                    "classes_chunk_0046"
+                ],
+                "retrieved_chunk_ids": [
+                    "classes_chunk_0043",
+                    "classes_chunk_0042",
+                    "classes_chunk_0036",
+                    "classes_chunk_0001",
+                    "classes_chunk_0068",
+                    "classes_chunk_0033",
+                    "classes_chunk_0085",
+                    "classes_chunk_0035",
+                    "classes_chunk_0051",
+                    "classes_chunk_0053"
+                ],
+                "latency_ms": 617.3807759996635,
+                "hit_at_3": 1,
+                "recall_at_3": 0.25,
+                "recall_at_10": 0.25,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q018",
+                "query": "What is the difference between positional-only and keyword-only parameters?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0066",
+                    "controlflow_chunk_0067",
+                    "controlflow_chunk_0064",
+                    "controlflow_chunk_0068",
+                    "controlflow_chunk_0070",
+                    "controlflow_chunk_0071",
+                    "controlflow_chunk_0079"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0066",
+                    "controlflow_chunk_0067",
+                    "controlflow_chunk_0065",
+                    "controlflow_chunk_0064",
+                    "controlflow_chunk_0070",
+                    "controlflow_chunk_0076",
+                    "controlflow_chunk_0075",
+                    "controlflow_chunk_0073",
+                    "controlflow_chunk_0069",
+                    "controlflow_chunk_0063"
+                ],
+                "latency_ms": 1205.2698049992614,
+                "hit_at_3": 1,
+                "recall_at_3": 0.2857142857142857,
+                "recall_at_10": 0.5714285714285714,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q019",
+                "query": "Why are lists inefficient when used as queues?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0011",
+                    "datastructures_chunk_0012"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0011",
+                    "datastructures_chunk_0010",
+                    "datastructures_chunk_0013",
+                    "standard_library_advanced_chunk_0029",
+                    "datastructures_chunk_0012",
+                    "datastructures_chunk_0035",
+                    "datastructures_chunk_0025",
+                    "introduction_chunk_0030",
+                    "datastructures_chunk_0034",
+                    "classes_chunk_0056"
+                ],
+                "latency_ms": 601.9462549993477,
+                "hit_at_3": 1,
+                "recall_at_3": 0.5,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q020",
+                "query": "How does Python search for an exception handler when an exception occurs?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "errors_chunk_0010",
+                    "errors_chunk_0011",
+                    "errors_chunk_0012",
+                    "errors_chunk_0014",
+                    "errors_chunk_0022",
+                    "errors_chunk_0019"
+                ],
+                "retrieved_chunk_ids": [
+                    "errors_chunk_0011",
+                    "errors_chunk_0022",
+                    "errors_chunk_0012",
+                    "errors_chunk_0035",
+                    "errors_chunk_0010",
+                    "errors_chunk_0019",
+                    "errors_chunk_0034",
+                    "errors_chunk_0025",
+                    "errors_chunk_0020",
+                    "controlflow_chunk_0018"
+                ],
+                "latency_ms": 1390.1728800001365,
+                "hit_at_3": 1,
+                "recall_at_3": 0.5,
+                "recall_at_10": 0.8333333333333334,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q021",
+                "query": "What is the difference between text mode and binary mode when opening files?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "file_handling_chunk_0029",
+                    "file_handling_chunk_0030",
+                    "file_handling_chunk_0031",
+                    "file_handling_chunk_0034",
+                    "file_handling_chunk_0038"
+                ],
+                "retrieved_chunk_ids": [
+                    "file_handling_chunk_0030",
+                    "file_handling_chunk_0029",
+                    "file_handling_chunk_0031",
+                    "file_handling_chunk_0035",
+                    "file_handling_chunk_0039",
+                    "file_handling_chunk_0028",
+                    "file_handling_chunk_0034",
+                    "file_handling_chunk_0038",
+                    "file_handling_chunk_0027",
+                    "file_handling_chunk_0036"
+                ],
+                "latency_ms": 761.2057300002562,
+                "hit_at_3": 1,
+                "recall_at_3": 0.6,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q022",
+                "query": "How does Python distinguish division from floor division?",
+                "category": "technical",
+                "relevant_chunk_ids": [
+                    "introduction_chunk_0006",
+                    "introduction_chunk_0005"
+                ],
+                "retrieved_chunk_ids": [
+                    "introduction_chunk_0006",
+                    "introduction_chunk_0007",
+                    "introduction_chunk_0005",
+                    "introduction_chunk_0041",
+                    "errors_chunk_0004",
+                    "errors_chunk_0038",
+                    "errors_chunk_0039",
+                    "errors_chunk_0023",
+                    "errors_chunk_0022",
+                    "standard_library_advanced_chunk_0035"
+                ],
+                "latency_ms": 722.6096240001425,
+                "hit_at_3": 1,
+                "recall_at_3": 1.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "query_id": "q023",
+                "query": "How do I repeat something a certain number of times?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "controlflow_chunk_0007",
+                    "controlflow_chunk_0008",
+                    "controlflow_chunk_0009",
+                    "controlflow_chunk_0010"
+                ],
+                "retrieved_chunk_ids": [
+                    "datastructures_chunk_0005",
+                    "introduction_chunk_0001",
+                    "controlflow_chunk_0052",
+                    "controlflow_chunk_0012",
+                    "controlflow_chunk_0007",
+                    "controlflow_chunk_0049",
+                    "controlflow_chunk_0051",
+                    "datastructures_chunk_0054",
+                    "datastructures_chunk_0053",
+                    "classes_chunk_0008"
+                ],
+                "latency_ms": 1112.1182900005806,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.25,
+                "reciprocal_rank": 0.2
+            },
+            {
+                "query_id": "q024",
+                "query": "How can I store information using names instead of numeric positions?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "datastructures_chunk_0044",
+                    "datastructures_chunk_0045",
+                    "datastructures_chunk_0046",
+                    "datastructures_chunk_0048",
+                    "datastructures_chunk_0047"
+                ],
+                "retrieved_chunk_ids": [
+                    "controlflow_chunk_0077",
+                    "controlflow_chunk_0028",
+                    "controlflow_chunk_0040",
+                    "file_handling_chunk_0043",
+                    "standard_library_advanced_chunk_0013",
+                    "modules_chunk_0020",
+                    "file_handling_chunk_0004",
+                    "classes_chunk_0005",
+                    "file_handling_chunk_0044",
+                    "file_handling_chunk_0006"
+                ],
+                "latency_ms": 803.0441840001004,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 0.0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "query_id": "q025",
+                "query": "How do I measure how fast my Python code runs?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "standard_library_chunk_0019",
+                    "standard_library_chunk_0020"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_chunk_0018",
+                    "modules_chunk_0025",
+                    "classes_chunk_0008",
+                    "standard_library_advanced_chunk_0016",
+                    "introduction_chunk_0023",
+                    "standard_library_chunk_0019",
+                    "standard_library_chunk_0020",
+                    "file_handling_chunk_0013",
+                    "standard_library_chunk_0021",
+                    "classes_chunk_0023"
+                ],
+                "latency_ms": 931.2232350002887,
+                "hit_at_3": 0,
+                "recall_at_3": 0.0,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 0.16666666666666666
+            },
+            {
+                "query_id": "q026",
+                "query": "How can I run multiple tasks at the same time?",
+                "category": "vague",
+                "relevant_chunk_ids": [
+                    "standard_library_advanced_chunk_0016",
+                    "standard_library_advanced_chunk_0017",
+                    "standard_library_advanced_chunk_0015",
+                    "standard_library_advanced_chunk_0018",
+                    "standard_library_advanced_chunk_0019"
+                ],
+                "retrieved_chunk_ids": [
+                    "standard_library_advanced_chunk_0016",
+                    "datastructures_chunk_0053",
+                    "standard_library_advanced_chunk_0015",
+                    "standard_library_advanced_chunk_0019",
+                    "classes_chunk_0006",
+                    "introduction_chunk_0043",
+                    "standard_library_advanced_chunk_0018",
+                    "standard_library_advanced_chunk_0017",
+                    "classes_chunk_0020",
+                    "modules_chunk_0002"
+                ],
+                "latency_ms": 957.41281500068,
+                "hit_at_3": 1,
+                "recall_at_3": 0.4,
+                "recall_at_10": 1.0,
+                "reciprocal_rank": 1.0
+            }
+        ]
+    }
+}
