@@ -9,3 +9,8 @@ __pycache__/
 
 # Generated annotation documents
 data/annotation/
+
+# Testing and local secrets
+.pytest_cache/
+*:Zone.Identifier
+.streamlit/secrets.toml
